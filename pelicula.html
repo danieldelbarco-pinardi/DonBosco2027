@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Película Don Bosco (2004) · fragmentos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito+Sans:wght@400;800&display=swap">
+<style>
+:root{--bg:#10151E;--sf:#1A2230;--ink:#EEF1F6;--mu:#A8B2C3;--ln:#2D3748}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif}
+.w{max-width:1240px;margin:auto;padding:16px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px}
+@media(max-width:860px){.w{grid-template-columns:minmax(0,1fr)}}
+h1{font:400 2.4rem/1.05 "Caveat Brush",cursive;margin:8px 0 4px}
+video{width:100%;background:#000;border-radius:12px;display:block}
+.now{margin-top:10px;color:var(--mu)}.now b{color:var(--ink)}
+.tl{position:relative;height:28px;background:var(--ln);border-radius:6px;margin:10px 0;cursor:pointer}
+.tl i{position:absolute;top:3px;bottom:3px;border-radius:3px;min-width:5px}
+.tl .ph{position:absolute;top:-3px;bottom:-3px;width:2px;background:#fff}
+ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;max-height:80vh;overflow:auto}
+button{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;background:var(--sf);border:1px solid var(--ln);border-left:6px solid var(--c);border-radius:10px;padding:10px 12px}
+button:hover,button:focus-visible,button.on{border-color:var(--c);outline:none}
+.tc{font-weight:800;color:var(--c)}.ds{display:block;color:var(--mu);font-size:.92rem}.us{font-size:.82rem;font-weight:800}
+label{display:flex;gap:8px;align-items:center;margin:8px 0;color:var(--mu)}
+</style></head><body>
+<div class="w">
+ <div>
+  <p><a href="index.html" style="color:#7fd6cf;font-weight:800;text-decoration:none">← Volver al Mes de Don Bosco</a></p>
+  <h1>Don Bosco (2004)</h1>
+  <video id="v" controls preload="metadata" src="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4"></video>
+  <p id="fb" hidden style="background:#2a1a1a;border-radius:10px;padding:.8rem 1rem">Esta vista no deja reproducir el vídeo aquí. <a style="color:#7fd6cf;font-weight:800" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4" target="_blank" rel="noopener">Ábrelo en el navegador</a> o publica la web en GitHub Pages.</p>
+  <div class="tl" id="tl" title="Clic para saltar"><span class="ph" id="ph"></span></div>
+  <p><a style="color:#7fd6cf;font-weight:800" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4" target="_blank" rel="noopener">▶ Ver la película completa</a></p>
+  <label><input type="checkbox" id="stop" checked> Parar al final de cada fragmento</label>
+  <p class="now" id="now">Elige un fragmento de la lista.</p>
+ </div>
+ <ul id="ls"></ul>
+</div>
+<script>
+{
+const F=[{"a": 330, "b": 530, "t": "Los chicos rezan por él", "d": "Arranque de la película: Don Bosco grave y sus chicos velándole toda la noche.", "u": "Semana 3 · Jue 28", "c": "#8A2B55"}, {"a": 530, "b": 1060, "t": "La infancia en Becchi", "d": "Juanito, Mamá Margarita, el hermano Antonio y la salida de casa.", "u": "Semana 1 · Lun 11 y mié 13", "c": "#C71C18"}, {"a": 1580, "b": 1650, "t": "El saltimbanqui", "d": "En la fiesta del pueblo, Juan sube a la cucaña y hace equilibrios ante todos.", "u": "Semana 1 · Mar 12", "c": "#C71C18"}, {"a": 1860, "b": 2370, "t": "Turín: chicos explotados y la cárcel", "d": "Talleres donde se abusa de los chavales, un chico que muere solo y la visita a la prisión.", "u": "Semana 1 · Jue 14", "c": "#C71C18"}, {"a": 2670, "b": 2790, "t": "Los primeros chicos de la calle", "d": "Don Bosco se mete en medio de una pandilla en plena calle.", "u": "Semana 1 · Sesión", "c": "#C71C18"}, {"a": 2870, "b": 3030, "t": "El chico del claustro", "d": "Un sacristán echa a un chaval y Don Bosco se queda con él. Es la escena que más recuerda a Garelli.", "u": "Semana 1 · Vie 15 · sesión", "c": "#C71C18"}, {"a": 3390, "b": 3750, "t": "Sin sitio: los echan", "d": "Quejas, policía y el oratorio que acaba en el bosque.", "u": "Semana 2 · Lun 18", "c": "#D9771A"}, {"a": 5460, "b": 5680, "t": "Una segunda oportunidad", "d": "En la cárcel, un chico que lo tiene todo perdido acaba abrazado a Don Bosco.", "u": "Semana 3 · Mar 26 · sesión", "c": "#8A2B55"}, {"a": 5740, "b": 5980, "t": "El cobertizo Pinardi", "d": "Don Bosco, hundido, encuentra por fin un sitio: el cobertizo y la fiesta de la mudanza.", "u": "Semana 2 · Mar 19 · sesión", "c": "#D9771A"}, {"a": 5960, "b": 6110, "t": "El patio de Valdocco", "d": "Arranca la segunda parte: juegos y alboroto en el patio recién estrenado.", "u": "Semana 2 · Jue 21", "c": "#D9771A"}, {"a": 6600, "b": 6640, "t": "Uno más en el patio", "d": "Don Bosco sentado entre los chicos, sin despacho de por medio.", "u": "Semana 3 · Mié 27", "c": "#8A2B55"}, {"a": 6800, "b": 7140, "t": "Mamá Margarita se va a Turín", "d": "Vuelve a Becchi a pedírselo, y ella deja su casa para cuidar a los chicos.", "u": "Semana 2 · Mié 20", "c": "#D9771A"}, {"a": 7200, "b": 7420, "t": "Un aprendiz y un contrato", "d": "Se enfrenta a un patrón que explota a un chico y firma un acuerdo con un artesano.", "u": "Semana 2 · Vie 22 · sesión", "c": "#D9771A"}, {"a": 11080, "b": 11720, "t": "La muerte de Don Bosco y el final", "d": "Sus últimos días y el rótulo final sobre la obra salesiana hoy.", "u": "Fiesta · Vie 29", "c": "#2E6FB6"}, {"a": 11600, "b": 11700, "t": "Rótulo final", "d": "La obra salesiana hoy.", "u": "Fiesta · cierre", "c": "#2E6FB6"}], D=11730, v=document.getElementById('v'), ls=document.getElementById('ls'), tl=document.getElementById('tl'), ph=document.getElementById('ph'), now=document.getElementById('now'), stop=document.getElementById('stop');
+const mm=s=>{s=Math.floor(s);return Math.floor(s/3600)+':'+String(Math.floor(s%3600/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+let cur=null;
+F.forEach((f,i)=>{
+ const li=document.createElement('li'),b=document.createElement('button');b.style.setProperty('--c',f.c);
+ b.innerHTML='<span class="tc"></span> <b></b><span class="ds"></span><span class="us"></span>';
+ b.querySelector('.tc').textContent=mm(f.a)+' – '+mm(f.b);b.querySelector('b').textContent=f.t;b.querySelector('.ds').textContent=f.d;b.querySelector('.us').textContent=f.u;
+ b.onclick=()=>play(i);li.append(b);ls.append(li);
+ const m=document.createElement('i');m.style.left=(f.a/D*100)+'%';m.style.width=((f.b-f.a)/D*100)+'%';m.style.background=f.c;m.title=f.t;tl.append(m);
+});
+function play(i){cur=i;const f=F[i];v.currentTime=f.a;v.play().catch(()=>{});now.innerHTML='';const b=document.createElement('b');b.textContent=f.t;now.append(b,' · '+mm(f.a)+' – '+mm(f.b));
+ document.querySelectorAll('#ls button').forEach((x,j)=>x.classList.toggle('on',j===i));location.hash='f'+(i+1);}
+v.addEventListener('error',()=>{document.getElementById('fb').hidden=false});
+v.addEventListener('timeupdate',()=>{ph.style.left=(v.currentTime/D*100)+'%';if(cur!==null&&stop.checked&&v.currentTime>=F[cur].b){v.pause();cur=null;}});
+tl.addEventListener('click',e=>{const r=tl.getBoundingClientRect();v.currentTime=(e.clientX-r.left)/r.width*D;cur=null;});
+const h=location.hash.match(/^#f(\d+)$/);if(h&&F[h[1]-1])v.addEventListener('loadedmetadata',()=>{play(h[1]-1);v.pause();},{once:true});
+}
+</script>
+</body></html>
