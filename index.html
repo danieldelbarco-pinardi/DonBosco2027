@@ -585,7 +585,7 @@ footer{padding:1.6rem 0 2.4rem;color:var(--mu);font-size:.9rem}
  <div class="pic"><img id="dmI" alt=""><button class="x" id="dmX" aria-label="Cerrar">×</button></div>
  <div class="tx">
   <div class="k" id="dmK"></div><h3 id="dmT"></h3><p id="dmP"></p>
-  <div class="ir"><div class="vs" id="dmV" role="group" aria-label="Versión de la imagen" hidden><button data-v="c" aria-pressed="true">En color</button><button data-v="facil" aria-pressed="false">Colorear · fácil</button><button data-v="detalle" aria-pressed="false">Colorear · con detalle</button></div><button type="button" class="zb" id="dmZ">⤢ Ampliar imagen</button><a class="dlc" id="dmD" href="#" hidden>⬇ Descargar para colorear</a></div><div class="q" id="dmQ"></div>
+  <div class="ir"><div id="dmV" hidden></div><button type="button" class="zb" id="dmZ">⤢ Ampliar imagen</button><span id="dmD" hidden></span></div><div class="q" id="dmQ"></div>
   <div class="dv" id="dmVid"><video id="dmVV" controls playsinline preload="metadata"></video><div class="dvf" id="dmVF" hidden>El vídeo no se puede reproducir aquí (en la vista previa de Claude están bloqueados los vídeos de otras webs; en la web publicada sí funciona).</div>
    <div class="dvb"><span id="dmVR"></span><label><input type="checkbox" id="dmVS" checked> Parar al final</label><button type="button" id="dmVB">⤢ Ver en grande</button></div></div>
   <div class="u"><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4" target="_blank" rel="noopener">Ver la película completa</a></div>
@@ -606,8 +606,8 @@ VV.addEventListener('timeupdate',()=>{if(VB&&$('dmVS').checked&&VV.currentTime>=
 VV.addEventListener('error',()=>{if(!VV.getAttribute('src'))return;VV.hidden=true;$('dmVF').hidden=false;});
 $('dmVB').addEventListener('click',()=>{VV.pause();const at=VV.currentTime>VA+1?VV.currentTime:VA;window.playVM&&window.playVM(VH,$('dmT').textContent,{at,stop:$('dmVS').checked});});
 const key=c=>c.dataset.img.replace(/^img\/|\.jpg$/g,'');
-function show(v){const c=cards[cur],k=key(c),has=COL.includes(k);if(!has)v='c';ver=v;
- $('dmV').hidden=!has;[...$('dmV').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+function show(v){const c=cards[cur],k=key(c),has=COL.includes(k);v='c';$('dmZ').textContent=has?'⤢ Ver en grande · también para colorear':'⤢ Ver en grande';ver=v;
+ $('dmV').hidden=true;[...$('dmV').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
  const src=v==='c'?c.dataset.img:'img/colorear/'+k+'-'+v+'.png';
  $('dmI').hidden=false;$('dmI').src=src;d.querySelector('.pic').classList.toggle('bw',v!=='c');
  const D=$('dmD');D.hidden=v==='c';D.href=src;D.setAttribute('download','colorear-'+k+'-'+v+'.png');}
