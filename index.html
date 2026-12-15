@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mes de Don Bosco 2027</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#049D95">
 <meta name="claude:search" content="Propuesta educativa para el mes de Don Bosco, del 11 al 31 de enero, para chicos y chicas de un centro salesiano. Tres semanas con una historia breve cada día, una sesión de tutoría semanal y una fiesta final, inspiradas en Valdocco: casa, patio, escuela e iglesia. Página tipo guía de campaña con calendario, fichas de sesión y recursos.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito+Sans:ital,wght@0,400;0,700;0,800;1,400&display=swap">
 <style>
@@ -22,6 +27,7 @@ p{margin:.5rem 0}a{color:var(--blue)}html{scroll-padding-top:72px;scroll-behavio
 section{padding-block:2.6rem}.mu{color:var(--mu)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<script>{let t='light';try{t=localStorage.getItem('db-theme')||'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)}</script>
 </head>
 <body>
 
@@ -52,11 +58,13 @@ section{padding-block:2.6rem}.mu{color:var(--mu)}
 nav.sec{background:var(--sf);border-bottom:1px solid var(--ln);overflow-x:auto}
 nav.sec .w{display:flex;gap:.2rem;white-space:nowrap}
 nav.sec a{flex:none;padding:.85rem .7rem;font-weight:800;color:var(--mu);text-decoration:none;border-bottom:3px solid transparent}
+nav.sec .thm{margin-left:auto;flex:none;align-self:center;font:inherit;font-size:1.15rem;width:44px;height:44px;padding:0;border-radius:999px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap}
+nav.sec .thm:hover,nav.sec .thm:focus-visible{border-color:var(--teal);outline:none}
 nav.sec a:hover,nav.sec a:focus-visible{color:var(--ink);border-bottom-color:var(--red)}
 nav.sec{position:sticky;top:0;z-index:5;scrollbar-width:none}nav.sec::-webkit-scrollbar{display:none}
 </style>
 <nav class="sec" aria-label="Secciones"><div class="w">
- <a href="#idea">La idea</a><a href="#calendario">Calendario</a><a href="#pelicula">La película</a><a href="#s1">Semana 1 · Casa</a><a href="#s2">Semana 2 · Patio y escuela</a><a href="#s3">Semana 3 · Iglesia</a><a href="#fiesta">Fiesta</a><a href="#equipo">Para el equipo</a><a href="#recursos">Recursos</a>
+ <a href="#idea">La idea</a><a href="#calendario">Calendario</a><a href="#pelicula">La película</a><a href="#s1">Semana 1 · Casa</a><a href="#s2">Semana 2 · Patio y escuela</a><a href="#s3">Semana 3 · Iglesia</a><a href="#fiesta">Fiesta</a><a href="#equipo">Para el equipo</a><a href="#recursos">Recursos</a><button class="thm" id="thm" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Cambiar a modo oscuro">☾</button>
 </div></nav>
 
 <style>
@@ -165,6 +173,21 @@ ol.ses .tc{color:var(--teal);font-weight:800;font-variant-numeric:tabular-nums}
 .day:hover,.day:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.12);outline:none;border-color:var(--c)}
 .day .th{width:calc(100% + 2rem);margin:-.9rem -1rem .6rem;aspect-ratio:4/3;object-fit:cover;border-radius:12px 12px 0 0;display:block;max-width:none}
 .day .op{margin-top:.5rem;font-weight:800;color:var(--c);font-size:.9rem}
+
+.zoomable{cursor:zoom-in}
+dialog.lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;background:rgba(6,9,16,.96);color:#fff}
+dialog.lb::backdrop{background:rgba(6,9,16,.9)}
+.lb .st{display:grid;grid-template-rows:minmax(0,1fr) auto;height:100%}
+.lb .im{display:grid;place-items:center;min-height:0;padding:3.6rem 1rem .6rem}
+.lb .im{overflow:hidden}.lb .im img{max-width:100%;max-height:calc(100dvh - 10.5rem);object-fit:contain;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.lb .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem 1rem;padding:.8rem 1rem calc(1rem + env(safe-area-inset-bottom,0px))}
+.lb .cap{flex:1 1 100%;text-align:center;opacity:.85;font-size:.95rem;max-width:60rem;margin-inline:auto}
+.lb .bar a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;border-radius:999px;font-weight:800;text-decoration:none;color:#1D2330;background:#fff}
+.lb .bar a.sec{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.lb .x{position:absolute;top:.8rem;right:.8rem;width:48px;height:48px;border-radius:50%;border:0;font:inherit;font-size:1.5rem;background:rgba(255,255,255,.92);color:#1D2330;cursor:pointer}
+.lb a:focus-visible,.lb .x:focus-visible{outline:3px solid #7fd6cf;outline-offset:2px}
+.dm .pic img{cursor:zoom-in}
+.dm .pic .zh{position:absolute;left:.8rem;bottom:.8rem;background:rgba(0,0,0,.6);color:#fff;font-size:.85rem;font-weight:800;border-radius:999px;padding:.3rem .7rem;pointer-events:none}
 dialog.dm{border:0;border-radius:20px;padding:0;width:min(1180px,96vw);height:min(760px,92vh);max-height:none;background:var(--sf);color:var(--ink);box-shadow:0 24px 80px rgba(0,0,0,.5);overflow:hidden}
 dialog.dm::backdrop{background:rgba(8,12,20,.78)}
 dialog.dm[open]{animation:dmIn .22s ease-out}
@@ -440,7 +463,7 @@ footer{padding:1.6rem 0 2.4rem;color:var(--mu);font-size:.9rem}
 
 
 <dialog class="dm" id="dm" aria-labelledby="dmT"><div class="in">
- <div class="pic"><img id="dmI" alt=""><button class="x" id="dmX" aria-label="Cerrar">×</button></div>
+ <div class="pic"><img id="dmI" alt=""><span class="zh">Pulsa para ampliar</span><button class="x" id="dmX" aria-label="Cerrar">×</button></div>
  <div class="tx">
   <div class="k" id="dmK"></div><h3 id="dmT"></h3><p id="dmP"></p><div class="q" id="dmQ"></div>
   <a class="go" id="dmG" target="_blank" rel="noopener"></a>
@@ -473,6 +496,45 @@ document.querySelectorAll('.day[data-img]').forEach(c=>{
 });
 $('dmX').addEventListener('click',()=>d.close());
 d.addEventListener('click',e=>{if(e.target===d)d.close();});
+}
+</script>
+<script>
+{
+const b=document.getElementById('thm'),r=document.documentElement;
+const paint=()=>{const d=r.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Cambiar a modo claro':'Cambiar a modo oscuro';b.setAttribute('aria-pressed',d)};
+new MutationObserver(paint).observe(r,{attributes:true,attributeFilter:['data-theme']});
+b.addEventListener('click',()=>{const t=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',t);try{localStorage.setItem('db-theme',t)}catch(e){}paint();});
+paint();
+}
+</script>
+
+<dialog class="lb" id="lb" aria-label="Imagen ampliada"><div class="st">
+ <button class="x" id="lbX" aria-label="Cerrar">×</button>
+ <div class="im"><img id="lbI" alt=""></div>
+ <div class="bar"><span class="cap" id="lbC"></span><a id="lbD" download>⬇ Descargar imagen</a><a class="sec" id="lbO" target="_blank" rel="noopener">Abrir en otra pestaña</a></div>
+</div></dialog>
+<script>
+{
+const lb=document.getElementById('lb'),I=document.getElementById('lbI'),C=document.getElementById('lbC'),D=document.getElementById('lbD'),O=document.getElementById('lbO');
+const full=src=>src.replace(/img\/([^/]+)\.jpg$/,'img/full/$1.jpg');
+const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\w]+/g,'-').replace(/^-|-$/g,'').toLowerCase().slice(0,60);
+window.openLB=(img,title)=>{
+ const src=full(img.getAttribute('src'));
+ I.src=src;I.alt=img.alt||title||'';C.textContent=title||img.alt||'';
+ D.href=src;D.setAttribute('download','don-bosco-'+(slug(title||img.alt||'ilustracion')||'ilustracion')+'.jpg');O.href=src;
+ lb.showModal();
+};
+let dl=null;try{window.claude&&window.claude.use&&window.claude.use('downloads').then(x=>{dl=x}).catch(()=>{})}catch(e){}
+D.addEventListener('click',async e=>{
+ if(!dl)return; e.preventDefault();
+ try{const r=await fetch(D.href);await dl.save({filename:D.getAttribute('download'),data:await r.blob()});}
+ catch(err){if(!err||err.code!=='declined'){window.open(D.href,'_blank','noopener')}}
+});
+document.getElementById('lbX').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('im'))lb.close();});
+document.querySelectorAll('.heroimg,figure.ill img').forEach(im=>{im.classList.add('zoomable');im.tabIndex=0;im.setAttribute('role','button');
+ const go=()=>openLB(im,im.alt);im.addEventListener('click',go);im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});});
+document.getElementById('dmI').addEventListener('click',()=>openLB(document.getElementById('dmI'),document.getElementById('dmT').textContent));
 }
 </script>
 </body>
