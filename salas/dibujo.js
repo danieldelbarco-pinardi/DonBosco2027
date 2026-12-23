@@ -2,6 +2,8 @@
 const COL={red:['#E2231A','#fff'],teal:['#00857F','#fff'],blue:['#2E6DB4','#fff'],orange:['#F39200','#151515'],purple:['#8B2D5F','#fff']};
 const POR=Object.fromEntries(SALAS.map(s=>[s.id,s]));
 const EJES={cp:{x:[43,501,880],y:[53,270,702,1135,1555,1780]},rv:{x:[50,226,595,960,1328,1504],y:[55,357,748,1112,1477,1866,2230]}};
+// sitio del rótulo cuando el plano se ve tumbado
+const TUMBADO={donbosco:[1152,577],savio:[1152,943],buzzetti:[1152,1310],rinaldi:[1152,1689],garelli:[350,936],besucco:[400,1360],cafasso:[400,1741],rua:[330,2055],barolo:[500,668],sales:[410,690],auxiliadora:[410,1570],comollo:[1160,1673],bordone:[705,903],'Despacho 1':[285,378],'Despacho 2':[285,633],'Recepción':[95,1960]};
 const dentro=(p,x,y)=>{let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const[a,b]=p[i],[d,e]=p[j];if((b>y)!==(e>y)&&x<(d-a)*(y-b)/(e-b)+a)c=!c;}return c;};
 const poli=p=>'M'+p.map(q=>q.join(' ')).join('L')+'Z';
 const caja=p=>{const x=p.map(q=>q[0]),y=p.map(q=>q[1]);return[Math.min(...x),Math.min(...y),Math.max(...x),Math.max(...y)];};
@@ -35,11 +37,11 @@ function mueble(f,m){const[t,x,y,w,h,r]=f,R=(a,b,c,d,q=.05)=>`<rect x="${a}" y="
  }return'';}
 
 // tamaño del rótulo según la sala
-function rotulo(r,m){const S=POR[r.id],b=caja(r.p),w=b[2]-b[0],h=b[3]-b[1],lin=[];S.n.split(' ').forEach(t=>{const u=lin[lin.length-1];if(u&&(u.length<4||t.length<4)&&(u+' '+t).length<11)lin[lin.length-1]=u+' '+t;else lin.push(t);});
+function rotulo(r,m,g){const S=POR[r.id],b=caja(r.p),A=b[2]-b[0],B=b[3]-b[1],w=g?B:A,h=g?A:B,lin=[];S.n.split(' ').forEach(t=>{const u=lin[lin.length-1];if(u&&(u.length<4||t.length<4)&&(u+' '+t).length<11)lin[lin.length-1]=u+' '+t;else lin.push(t);});
  const mx=Math.max(...lin.map(t=>t.length)),fs=Math.min(w*.84/(mx*.72),h*.8/(lin.length+1.2),m(.95),w*.92/(S.s.length*.27));return{lin,fs,w:Math.max(mx*.72*fs,S.s.length*.24*fs)+m(.1),h:(lin.length+.7)*fs};}
 
-function planta(e,i,{capas=1,cotas=true}={}){
- const B=PLANOS[e],f=B.fl[i],[X0,Y0,X1,Y1]=f.box,m=v=>v/B.k,M=m(1.9),vb=[X0-M,Y0-M,X1-X0+2*M,Y1-Y0+2*M],st=(w,x='')=>`fill="none" stroke="#151515" stroke-width="${m(w)}" ${x}`;
+function planta(e,i,{capas=1,cotas=true,gira=false}={}){
+ const B=PLANOS[e],f0=B.fl[i],pon=r=>gira&&r.l&&TUMBADO[r.id||r.n]?{...r,l:TUMBADO[r.id||r.n]}:r,f=gira?{...f0,R:f0.R.map(pon),O:f0.O.map(pon)}:f0,[X0,Y0,X1,Y1]=f.box,m=v=>v/B.k,M=m(1.9),vb=[X0-M,Y0-M,X1-X0+2*M,Y1-Y0+2*M],st=(w,x='')=>`fill="none" stroke="#151515" stroke-width="${m(w)}" ${x}`;
  const muros=[...f.W.map(([a,b,c,d])=>`M${a} ${b}H${c}V${d}H${a}Z`),...f.Q.map(q=>{let s=0;q.forEach((p,j)=>{const n=q[(j+1)%q.length];s+=p[0]*n[1]-n[0]*p[1];});return poli(s<0?[...q].reverse():q);})].join('');
  const pil=f.C.map(([x,y,r])=>{const t=m(r?.24:.2);return r?`M${+x-t} ${y}a${t} ${t} 0 1 1 ${2*t} 0a${t} ${t} 0 1 1 ${-2*t} 0Z`:`M${+x-t} ${+y-t}h${2*t}v${2*t}h${-2*t}Z`;}).join('');
  // suelos
@@ -51,7 +53,7 @@ function planta(e,i,{capas=1,cotas=true}={}){
  f.T.forEach(t=>{const[k,a,b,c,h]=t;if(k==='ramp'){const v=a===c,z=m(.16);d+=`<path d="M${a} ${b}L${c} ${h}${v?`m${-z} ${h<b?z:-z}L${c} ${h}l${z} ${h<b?z:-z}`:`m${-z} ${-z}L${c} ${h}l${-z} ${z}`}" ${st(.03)}/><circle cx="${a}" cy="${b}" r="${m(.06)}" fill="#151515"/>`;}});
  if(f.L.length)d+=`<path d="${f.L.map(([a,b,c,h])=>`M${a} ${b}L${c} ${h}`).join('')}" ${st(.018)}/>`;
  // mobiliario: claro sobre las salas de color
- const cajas=f.R.map(r=>{const t=rotulo(r,m);return[r.l[0]-t.w/2,r.l[1]-t.h/2,r.l[0]+t.w/2,r.l[1]+t.h/2];}),pisa=x=>!['pizarra','pavimento'].includes(x[0])&&cajas.some(b=>{const w=(x[5]%180?x[4]:x[3])||m(.8),h=(x[5]%180?x[3]:x[4])||m(.8),g=x[0]==='redonda'?w*1.3:0;return x[1]+w/2+g>b[0]&&x[1]-w/2-g<b[2]&&x[2]+h/2+m(.5)+g>b[1]&&x[2]-h/2-g<b[3];});
+ const cajas=f.R.map(r=>{const t=rotulo(r,m,gira),w=gira?t.h:t.w,h=gira?t.w:t.h;return[r.l[0]-w/2,r.l[1]-h/2,r.l[0]+w/2,r.l[1]+h/2];}),pisa=x=>!['pizarra','pavimento'].includes(x[0])&&cajas.some(b=>{const w=(x[5]%180?x[4]:x[3])||m(.8),h=(x[5]%180?x[3]:x[4])||m(.8),g=x[0]==='redonda'?w*1.3:0;return x[1]+w/2+g>b[0]&&x[1]-w/2-g<b[2]&&x[2]+h/2+m(.5)+g>b[1]&&x[2]-h/2-g<b[3];});
  const mu={};f.F.forEach(x=>{if(pisa(x))return;const cx=x[0]==='pavimento'?(x[1]+x[3])/2:x[1],cy=x[0]==='pavimento'?(x[2]+x[4])/2:x[2],r=f.R.find(r=>dentro(r.p,cx,cy)),c=r?COL[POR[r.id].col][1]:'#7B818C';(mu[(r?r.id:'')+'|'+c]??=[]).push(mueble(x,m));});
  const mob=`<g class="mob">${Object.entries(mu).map(([k,v])=>{const[id,c]=k.split('|');return`<g data-m="${id}" fill="${c}" fill-opacity="${id?.13:.05}" stroke="${c}" stroke-opacity="${id?.62:.9}" stroke-width="${m(.024)}" stroke-linejoin="round">${v.join('')}</g>`;}).join('')}</g>`;
  // ventanas
@@ -61,10 +63,10 @@ function planta(e,i,{capas=1,cotas=true}={}){
  // ejes y cotas
  let ej='';const E=EJES[e],xa=Y0-m(1.35),ya=X0-m(1.35),R=m(.34),tx=(x,y,t,k=.34,rot=0)=>`<text x="${x}" y="${y}" font-size="${m(k)}" text-anchor="middle" dominant-baseline="central" ${rot?`transform="rotate(${rot} ${x} ${y})"`:''}>${t}</text>`;
  const dd=`stroke-dasharray="${m(.5)} ${m(.12)} ${m(.08)} ${m(.12)}"`;
- E.x.forEach((x,j)=>{ej+=`<path d="M${x} ${xa+R}V${Y1+m(.95)}" ${st(.014,dd+' opacity=".5"')}/><circle cx="${x}" cy="${xa}" r="${R}" ${st(.03)}/>`+tx(x,xa,'ABCDEF'[j]);if(j){const p=E.x[j-1],y=Y1+m(.8);ej+=`<path d="M${p} ${y}H${x}" ${st(.02)}/>`+tx((x+p)/2,y+m(.27),es((x-p)*B.k),.3);}ej+=`<path d="M${x-m(.12)} ${Y1+m(.92)}l${m(.24)} ${-m(.24)}" ${st(.045)}/>`;});
+ E.x.forEach((x,j)=>{ej+=`<path d="M${x} ${xa+R}V${Y1+m(.95)}" ${st(.014,dd+' opacity=".5"')}/><circle cx="${x}" cy="${xa}" r="${R}" ${st(.03)}/>`+tx(x,xa,'ABCDEF'[j]);if(j){const p=E.x[j-1],y=Y1+m(.8);ej+=`<path d="M${p} ${y}H${x}" ${st(.02)}/>`+tx((x+p)/2,y+m(gira?.52:.27),es((x-p)*B.k),.3);}ej+=`<path d="M${x-m(.12)} ${Y1+m(.92)}l${m(.24)} ${-m(.24)}" ${st(.045)}/>`;});
  E.y.forEach((y,j)=>{ej+=`<path d="M${ya+R} ${y}H${X1+m(.95)}" ${st(.014,dd+' opacity=".5"')}/><circle cx="${ya}" cy="${y}" r="${R}" ${st(.03)}/>`+tx(ya,y,j+1);if(j){const p=E.y[j-1],x=X1+m(.8);ej+=`<path d="M${x} ${p}V${y}" ${st(.02)}/>`+tx(x+m(.27),(y+p)/2,es((y-p)*B.k),.3,-90);}ej+=`<path d="M${X1+m(.68)} ${y+m(.12)}l${m(.24)} ${-m(.24)}" ${st(.045)}/>`;});
  const svg=(c,x='')=>`<svg viewBox="${vb.join(' ')}" aria-hidden="true" ${x}>${c}</svg>`;
- const lab=f.R.map(r=>{const S=POR[r.id],{lin,fs}=rotulo(r,m);
+ const lab=f.R.map(r=>{const S=POR[r.id],{lin,fs}=rotulo(r,m,gira);
   return`<button type="button" class="et" data-id="${r.id}" style="left:${((r.l[0]-vb[0])/vb[2]*100).toFixed(2)}%;top:${((r.l[1]-vb[1])/vb[3]*100).toFixed(2)}%;--f:${fs.toFixed(1)};--c:${COL[S.col][0]};--on:${COL[S.col][1]}"><b>${lin.join('<br>')}</b><small>${S.s}</small></button>`;}).join('');
  const lo=f.O.filter(o=>o.l&&o.n).map(o=>`<span class="es" style="left:${((o.l[0]-vb[0])/vb[2]*100).toFixed(2)}%;top:${((o.l[1]-vb[1])/vb[3]*100).toFixed(2)}%;--f:${m(.27).toFixed(1)}">${o.n}</span>`).join('');
  return{vb,f,html:`<div class="planta" data-i="${i}" style="aspect-ratio:${vb[2]}/${vb[3]}">

@@ -4,14 +4,14 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="favicon-32.png?v=2" sizes="32x32" type="image/png"><link rel="stylesheet" href="salas/base.css"><link rel="stylesheet" href="salas/estilo.css"></head><body>
 <header class="top"><div class="w"><a class="brand" href="index.html"><img src="img/logo-esta-es-tu-casa.png" alt="Esta es tu casa"><span>Mes de Don Bosco</span></a>
-<nav><a href="#iniciativa">La iniciativa</a><a href="#planos">Planos</a><a href="#quien">Quién es quién</a></nav><a class="vuelve" href="index.html#salas">Volver al mes</a><button class="thm" id="thm" type="button" aria-label="Cambiar entre modo claro y oscuro">☾</button></div></header>
+<nav><a href="#iniciativa">La iniciativa</a><a href="#planos" data-full>Planos</a><a href="#quien">Quién es quién</a></nav><a class="vuelve" href="index.html#salas">Volver al mes</a><button class="thm" id="thm" type="button" aria-label="Cambiar entre modo claro y oscuro">☾</button></div></header>
 <main>
 <section id="iniciativa"><div class="w">
  <div class="ini"><div><h1>Cada sala tiene un nombre</h1>
   <p class="ld">En una casa, las habitaciones no se llaman «Aula 2». Se llaman por lo que pasa en ellas o por quien vive allí. Si esta es nuestra casa, sus salas también merecen un nombre.</p></div>
   <div><p>Hace tiempo acordamos que cada sala llevaría el nombre de una persona o un lugar de la vida de Don Bosco. En algunas cristaleras ya está puesto, pero poca gente sabe quién es quién.</p>
   <p>En el mes de Don Bosco lo damos a conocer. Cada puerta tendrá un rótulo con su nombre y su cara, y cada grupo o equipo preparará algo, a su manera, sobre el personaje de su sala.</p>
-  <p class="irp"><a href="#planos">Ver los planos</a></p></div></div>
+  <p class="irp"><a href="#planos" data-full>Ver los planos</a></p></div></div>
 </div></section>
 <section id="porque"><div class="w">
  <h2>Por qué lo hacemos</h2>
@@ -23,15 +23,17 @@
  <li><h3>Que llamemos a las salas por su nombre</h3><p>Los dos edificios repiten Aula 1, 2, 3 y 4. «Quedamos en Buzzetti» suena a casa y solo puede ser un sitio.</p></li></ol>
 </div></section>
 <section id="planos"><div class="w">
- <div class="cab"><h2>Busca tu sala</h2><p>Pulsa una sala en el plano, o búscala en el directorio, para saber quién es, por qué está ahí y cómo llegar.</p></div>
- <div class="visor">
+ <div class="cab"><h2>Busca tu sala</h2><p>Ábrelos a pantalla completa y pulsa una sala, o búscala en el directorio, para saber quién es, por qué está ahí y cómo llegar.</p></div>
+ <div class="visor" id="visor">
   <div class="barra">
    <div class="seg" id="edi" role="group" aria-label="Edificio"><button type="button" data-e="cp">Casa Pinardi</button><button type="button" data-e="rv">Edificio antiguo</button></div>
    <div class="seg" id="pla" role="group" aria-label="Planta"></div>
    <div class="seg" id="vis" role="group" aria-label="Vista"><button type="button" data-v="2">Plano</button><button type="button" data-v="3">3D</button></div>
+   <button type="button" class="bf" id="bF">Pantalla completa</button><button type="button" class="bx" id="bX" aria-label="Cerrar los planos">×</button>
   </div>
   <div class="cuerpo">
    <div class="lienzo" id="lienzo"><div id="esc"></div>
+    <button type="button" class="bd" id="bD" aria-controls="panel">Directorio</button>
     <div class="leyenda" id="ley"><b id="leT"></b><div class="regla"><i></i><i></i><i></i><i></i><i></i></div><span id="leE"></span></div>
     <div class="ctl"><button type="button" id="bC" class="tx" aria-pressed="true">Cotas</button><button type="button" id="bM" class="tx" aria-pressed="true">Muebles</button><button type="button" id="zm" aria-label="Alejar">−</button><button type="button" id="zM" aria-label="Acercar">+</button><button type="button" id="z0" class="tx">Centrar</button></div>
    </div>
