@@ -1,0 +1,12 @@
+@font-face{font-family:"Archivo Black";src:url(../fuentes/archivo-black.woff) format("woff");font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../fuentes/dmsans.woff) format("woff");font-weight:100 1000;font-display:swap}
+.planta{position:absolute;left:0;top:0;transform-style:preserve-3d;transform-origin:50% 50%;color:#151515}
+.planta svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible;pointer-events:none}
+.planta .capa{transform:translateZ(calc(var(--z)*var(--h,0px)))}
+.planta .sobre{transform:translateZ(1px)}
+.planta .sala{pointer-events:auto;cursor:pointer;transition:opacity .2s}
+.et,.es{position:absolute;transform:translate(-50%,-50%) translateZ(calc(var(--h,0px) + 2px)) rotateZ(var(--rz,0deg)) rotateX(var(--rx,0deg));text-align:center;white-space:nowrap;font-family:"DM Sans",sans-serif}
+.et{border:0;background:none;padding:.2em .35em;color:var(--on);font-size:calc(var(--f)*var(--s)*1px);line-height:1;cursor:pointer;border-radius:.4em;transition:opacity .2s}
+.et b{display:block;font:400 1em/.96 "Archivo Black",sans-serif;letter-spacing:-.02em}
+.et small{display:block;font-weight:700;font-size:.4em;line-height:1.2;margin-top:.35em}
+.es{font-size:calc(var(--f)*var(--s)*1px);font-weight:600;line-height:1.2;color:#555A63;pointer-events:none}

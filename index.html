@@ -8,134 +8,55 @@
 <link rel="icon" href="favicon-32.png?v=2" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="manifest" href="site.webmanifest?v=2">
-<meta name="theme-color" content="#049D95">
-<meta name="claude:search" content="Propuesta educativa para el mes de Don Bosco, del 11 al 31 de enero, para chicos y chicas de un centro salesiano: colegio, proyectos de empleo, programas socioeducativos… Tres semanas con una historia breve cada día, una sesión de grupo semanal y una fiesta final, inspiradas en Valdocco: casa, patio, escuela e iglesia. Página tipo guía de campaña con calendario, fichas de sesión y recursos.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito+Sans:ital,wght@0,400;0,700;0,800;1,400&display=swap">
-<style>
-:root{color-scheme:light dark;
---bg:light-dark(#F6F7F9,#10151E);--sf:light-dark(#fff,#1A2230);--ink:light-dark(#1D2330,#EEF1F6);--mu:light-dark(#566074,#A8B2C3);--ln:light-dark(#DCE1E8,#2D3748);
---teal:light-dark(#049D95,#2EC4BA);--red:light-dark(#C71C18,#E5483F);--blue:light-dark(#2E6FB6,#5C9AE0);--orange:light-dark(#D9771A,#F6A04A);--purple:light-dark(#8A2B55,#C4699C);
---soft:light-dark(#FFF0DC,#3A2A18);--soft-ink:light-dark(#5E3300,#FFD9AE);--hero:light-dark(#049D95,#0B4F4B);
---fd:"Caveat Brush","Segoe Print",cursive;--fb:"Nunito Sans","Segoe UI",system-ui,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--fb);overflow-x:clip}
-h1,h2,h3{font-family:var(--fd);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(2rem,5vw,2.8rem);margin:0 0 .6rem}h3{font-size:1.6rem;margin:1.4rem 0 .4rem}
-p{margin:.5rem 0}a{color:var(--blue)}html{scroll-padding-top:72px;scroll-behavior:smooth}
-.w{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
-section{padding-block:2.6rem}.mu{color:var(--mu)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Propuesta educativa para el mes de Don Bosco, del 11 al 31 de enero de 2027: una historia breve cada día, una sesión de grupo semanal y una fiesta final, inspiradas en Valdocco.">
+<link rel="preload" href="fuentes/archivo-black.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="estilo.css">
 <script>{let t='light';try{t=localStorage.getItem('db-theme')||'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)}</script>
 </head>
 <body>
 
-<style>
-.hero{background:var(--hero);color:#fff}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:2rem;align-items:center;padding-block:2.4rem 2.8rem}
-.hero .k{font-weight:800;opacity:.9}
-.hero h1{font-size:clamp(2.8rem,7vw,4.6rem);margin:.3rem 0 .6rem}
-.hero .lema{font-family:var(--fd);font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.15;margin:0 0 1rem}
-.hero .lema span{white-space:nowrap}
-.hero p{max-width:34rem}
-.hero svg,.heroimg{width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.3)}
-@media(max-width:760px){.hero .w{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:30rem;margin-inline:auto}}
-</style>
-<header class="hero">
- <div class="w">
-  <div>
-   <div class="k">Campaña de pastoral «Esta es tu casa» · Propuesta para el equipo</div>
-   <h1>Mes de Don Bosco</h1>
-   <p class="lema">Valdocco: <span>casa,</span> <span>patio,</span> <span>escuela</span> <span>e iglesia</span></p>
-   <p><b>Del 11 al 31 de enero de 2027.</b> Muchos de nuestros chicos y chicas llevan aquí unos meses o poco más de un año y apenas saben quién fue Don Bosco ni por qué este sitio se llama <b>Pinardi</b>. Este mes es para contárselo: su historia, su misión y, sobre todo, su forma de hacer.</p>
-  </div>
-  <img class="heroimg" src="img/hero.jpg" width="1600" height="903" alt="Ilustración de Valdocco al atardecer: Don Bosco juega con chicos ante el cobertizo Pinardi mientras Mamá Margarita mira desde la puerta">
- </div>
-</header>
-
-<style>
-nav.sec{background:var(--sf);border-bottom:1px solid var(--ln);overflow-x:auto}
-nav.sec .w{display:flex;gap:.2rem;white-space:nowrap}
-nav.sec a{flex:none;padding:.85rem .7rem;font-weight:800;color:var(--mu);text-decoration:none;border-bottom:3px solid transparent}
-nav.sec .thm{margin-left:auto;flex:none;align-self:center;font:inherit;font-size:1.15rem;width:44px;height:44px;padding:0;border-radius:999px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap}
-nav.sec .thm:hover,nav.sec .thm:focus-visible{border-color:var(--teal);outline:none}
-nav.sec a:hover,nav.sec a:focus-visible{color:var(--ink);border-bottom-color:var(--red)}
-nav.sec{position:sticky;top:0;z-index:5;scrollbar-width:none}nav.sec::-webkit-scrollbar{display:none}
-nav.sec{overflow:visible}
-nav.sec .w{align-items:center;position:relative}
-nav.sec .ls{display:flex;align-items:center;gap:.1rem;flex-wrap:nowrap}
-nav.sec .ls>a,nav.sec .ddb{padding:.85rem .6rem}
-nav.sec .ddb{font:inherit;font-weight:800;color:var(--mu);background:none;border:0;border-bottom:3px solid transparent;cursor:pointer}
-nav.sec .ddb:hover,nav.sec .ddb:focus-visible,nav.sec .ddb.on{color:var(--ink);border-bottom-color:var(--red);outline:none}
-nav.sec a.on{color:var(--ink);border-bottom-color:var(--teal)}
-nav.sec .dd{position:relative}
-nav.sec .ddm{display:none;position:absolute;top:100%;left:0;min-width:15rem;background:var(--sf);border:1px solid var(--ln);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.18);padding:.4rem;z-index:6}
-nav.sec .dd.open .ddm{display:block}
-nav.sec .ddm a{display:block;padding:.6rem .8rem;border-radius:8px;border-bottom:0}
-nav.sec .ddm a:hover,nav.sec .ddm a:focus-visible,nav.sec .ddm a.on{background:var(--soft);color:var(--soft-ink)}
-nav.sec .mb{display:none;font:inherit;font-weight:800;min-height:44px;padding:.4rem 1rem;margin:.4rem 0;border-radius:999px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);cursor:pointer}
-@media(max-width:900px){
- nav.sec .mb{display:inline-flex;align-items:center}
- nav.sec .ls{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--sf);border-bottom:1px solid var(--ln);box-shadow:0 14px 30px rgba(0,0,0,.18);padding:.4rem 1rem 1rem;max-height:calc(100dvh - 4rem);overflow-y:auto}
- nav.sec.open .ls{display:flex}
- nav.sec .ls>a{border-bottom:1px solid var(--ln);padding:.8rem .2rem}
- nav.sec .ddb{display:none}
- nav.sec .ddm{display:block;position:static;box-shadow:none;border:0;padding:0;min-width:0;background:none}
- nav.sec .ddm a{border-bottom:1px solid var(--ln);border-radius:0;padding:.8rem .2rem}
-}
-
-</style>
-<nav class="sec" id="nav" aria-label="Secciones"><div class="w">
- <button class="mb" id="mnB" type="button" aria-expanded="false" aria-controls="mnL">☰ Menú</button>
+<div class="top"><div class="w">
+ <a class="brand" href="#top"><img src="img/logo-esta-es-tu-casa.png" width="491" height="370" alt="Esta es tu casa"><span>Mes de Don Bosco</span></a>
+ <nav class="sec" id="nav" aria-label="Secciones">
+ <button class="mb" id="mnB" type="button" aria-expanded="false" aria-controls="mnL">Menú</button>
  <div class="ls" id="mnL">
-  <a href="#idea">La idea</a><a href="#calendario">Calendario</a><a href="#pelicula">Película</a>
-  <div class="dd" id="dd"><button class="ddb" id="ddB" type="button" aria-expanded="false" aria-controls="ddM">Semanas <span aria-hidden="true">▾</span></button>
-   <div class="ddm" id="ddM"><a href="#s1">Semana 1 · Casa</a><a href="#s2">Semana 2 · Patio y escuela</a><a href="#s3">Semana 3 · Iglesia</a></div></div>
-  <a href="#fiesta">Fiesta</a><a href="#equipo">Equipo</a><a href="#ilustraciones">Ilustraciones</a><a href="#recursos">Recursos</a>
+  <a href="#calendario">Hoy</a><a href="#idea">Cómo funciona</a>
+  <div class="dd" id="dd"><button class="ddb" id="ddB" type="button" aria-expanded="false" aria-controls="ddM">Semanas<span class="ca" aria-hidden="true"></span></button>
+   <div class="ddm" id="ddM"><a href="#s1">Semana 1, Casa</a><a href="#s2">Semana 2, Patio y escuela</a><a href="#s3">Semana 3, Iglesia</a></div></div>
+<!--salas-->  <a href="salas.html">Salas</a><!--/salas-->
+  <a href="#fiesta">Fiesta</a><a href="#pelicula">Película</a><a href="#recursos">Recursos</a><a href="#equipo">Equipo</a>
  </div>
+</nav>
  <button class="thm" id="thm" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Cambiar a modo oscuro">☾</button>
-</div></nav>
-<script>
-{
-const N=document.getElementById('nav'),B=document.getElementById('mnB'),D=document.getElementById('dd'),DB=document.getElementById('ddB');
-const setDD=o=>{D.classList.toggle('open',o);DB.setAttribute('aria-expanded',o)};
-const setM=o=>{N.classList.toggle('open',o);B.setAttribute('aria-expanded',o);B.textContent=o?'✕ Cerrar':'☰ Menú'};
-DB.addEventListener('click',e=>{e.stopPropagation();setDD(!D.classList.contains('open'))});
-B.addEventListener('click',e=>{e.stopPropagation();setM(!N.classList.contains('open'))});
-N.querySelectorAll('.ls a').forEach(a=>a.addEventListener('click',()=>{setDD(false);setM(false)}));
-document.addEventListener('click',e=>{if(!D.contains(e.target))setDD(false);if(!N.contains(e.target))setM(false)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){setDD(false);setM(false)}});
-// resalta la sección en la que estás
-const links=[...N.querySelectorAll('.ls a')],map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
-const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.remove('on'));const l=map.get(en.target.id);if(l){l.classList.add('on');DB.classList.toggle('on',!!l.closest('.ddm'))}}})},{rootMargin:'-45% 0px -50% 0px'});
-map.forEach((l,id)=>{const el=document.getElementById(id);if(el)io.observe(el)});
-}
-</script>
-
-<style>
-.idea{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:2rem}
-@media(max-width:760px){.idea{grid-template-columns:minmax(0,1fr)}}
-.lead{font-size:1.15rem}
-.bridge{background:var(--soft);color:var(--soft-ink);border-radius:14px;padding:1.1rem 1.3rem}
-.bridge h3{margin-top:0}
-.fmt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
-@media(max-width:760px){.fmt{grid-template-columns:minmax(0,1fr)}}
-.fmt div{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:1rem 1.1rem}
-.fmt b.t{font-family:var(--fd);font-weight:400;font-size:1.55rem;display:block;line-height:1.1}
-.fmt .m{color:var(--teal);font-weight:800}
-</style>
+</div></div>
+<header class="hero" id="top"><div class="w">
+ <div>
+  <span class="k">Campaña de pastoral «Esta es tu casa»</span>
+  <h1>Mes de Don&nbsp;Bosco</h1>
+  <p class="lema">Valdocco: <span class="l1">casa</span> <span class="l2">patio</span> <span class="l3">escuela</span> <span class="l4">iglesia</span></p>
+  <p class="intro"><b>Del 11 al 31 de enero de 2027.</b> Muchos de los chicos y chicas que acompañamos apenas saben quién fue Don Bosco ni por qué nuestra casa se llama <b>Pinardi</b>. Este mes es para contárselo: su historia, su misión y, sobre todo, su forma de hacer.</p>
+ </div>
+ <div class="pic">
+  <img class="heroimg" src="img/hero.jpg" width="1600" height="903" alt="Ilustración de Valdocco al atardecer: Don Bosco juega con chicos ante el cobertizo Pinardi mientras Mamá Margarita mira desde la puerta">
+  <img class="stk" src="img/logo-esta-es-tu-casa.png" width="491" height="370" alt="">
+  <span class="when" aria-hidden="true"><b>11–31</b>enero 2027</span>
+ </div>
+</div></header>
+<section id="calendario"><div class="w">
+ <div class="hoy">
+  <div><span class="lbl" id="hoyL">Hoy</span><h2 id="hoyT">Del 11 al 31 de enero</h2><p id="hoyP">Tres semanas con una historia cada día y una fiesta para cerrar. Pincha un día para abrir su historia.</p></div>
+  <button class="btn" type="button" id="hoyB">Abrir el primer día</button>
+ </div>
+ <div class="cal3" id="strip" aria-label="Calendario del mes"><span class="hh"></span><span class="hh">Lunes</span><span class="hh">Martes</span><span class="hh">Miércoles</span><span class="hh">Jueves</span><span class="hh">Viernes</span><span class="wkl" style="--c:var(--red)">Casa</span><button type="button" data-dia="11" style="--c:var(--red);--on:var(--on-red)"><b>11</b><span class="w">Lunes</span><span class="t">Un niño de Becchi</span></button><button type="button" data-dia="12" style="--c:var(--red);--on:var(--on-red)"><b>12</b><span class="w">Martes</span><span class="t">El saltimbanqui</span></button><button type="button" data-dia="13" style="--c:var(--red);--on:var(--on-red)"><b>13</b><span class="w">Miércoles</span><span class="t">Irse de casa a los doce</span></button><button type="button" data-dia="14" style="--c:var(--red);--on:var(--on-red)"><b>14</b><span class="w">Jueves</span><span class="t">Turín, 1841</span></button><button type="button" data-dia="15" style="--c:var(--red);--on:var(--on-red)"><b>15</b><span class="w">Viernes</span><span class="t">«¿Sabes silbar?»</span></button><span class="wkl" style="--c:var(--orange)">Patio y escuela</span><button type="button" data-dia="18" style="--c:var(--orange);--on:var(--on-orange)"><b>18</b><span class="w">Lunes</span><span class="t">El oratorio que no tenía sitio</span></button><button type="button" data-dia="19" style="--c:var(--orange);--on:var(--on-orange)"><b>19</b><span class="w">Martes</span><span class="t">El cobertizo Pinardi</span></button><button type="button" data-dia="20" style="--c:var(--orange);--on:var(--on-orange)"><b>20</b><span class="w">Miércoles</span><span class="t">Llega Mamá Margarita</span></button><button type="button" data-dia="21" style="--c:var(--orange);--on:var(--on-orange)"><b>21</b><span class="w">Jueves</span><span class="t">Miguel Magone, el jefe del patio</span></button><button type="button" data-dia="22" style="--c:var(--orange);--on:var(--on-orange)"><b>22</b><span class="w">Viernes</span><span class="t">Un oficio y un contrato</span></button><span class="wkl" style="--c:var(--purple)">Iglesia</span><button type="button" data-dia="25" style="--c:var(--purple);--on:var(--on-purple)"><b>25</b><span class="w">Lunes</span><span class="t">El sueño de los nueve años</span></button><button type="button" data-dia="26" style="--c:var(--purple);--on:var(--on-purple)"><b>26</b><span class="w">Martes</span><span class="t">Domingo Savio: «Yo soy la tela»</span></button><button type="button" data-dia="27" style="--c:var(--purple);--on:var(--on-purple)"><b>27</b><span class="w">Miércoles</span><span class="t">Razón, religión y cariño</span></button><a href="#fiesta" data-f="28" class="fi"><b>28</b><span class="w">Jueves</span><span class="t">Fiesta (grupos de tarde)</span></a><a href="#fiesta" data-f="29" class="fi"><b>29</b><span class="w">Viernes</span><span class="t">Fiesta (grupos de mañana)</span></a></div>
+ <p class="d31">El jueves 28, los grupos de mañana cuentan su última historia y los de tarde celebran la fiesta. El domingo 31 es el día de Don Bosco.</p>
+</div></section>
 <section id="idea"><div class="w">
- <h2>La idea, en corto</h2>
+ <h2>Cómo funciona</h2>
  <div class="idea">
   <div>
-   <p class="lead">Don Bosco no empezó con un colegio. Empezó con <b>un chico recién llegado a una ciudad que no conocía</b>, al que alguien preguntó cómo se llamaba. Eso es justo lo que viven muchos de nuestros chicos y chicas, así que no hace falta forzar nada para que la historia les toque.</p>
+   <p class="lead">Don Bosco no empezó con un colegio. Empezó con <b>un chico recién llegado a una ciudad que no conocía</b>, al que alguien preguntó cómo se llamaba. Es lo mismo que han vivido muchos de los chicos y chicas que acompañamos, así que la historia les toca sin forzar nada.</p>
    <p>Sirve para cualquier grupo de la casa: aulas del colegio y la FP, proyectos de empleo, programas socioeducativos, centros de día… Quien lo lleva es el educador o la educadora de referencia del grupo, sea cual sea su papel.</p>
-   <p>Proponemos tres semanas que siguen su vida en orden y recogen las cuatro palabras del dosier de la inspectoría:</p>
-   <p><b style="color:var(--red)">Semana 1 · Casa:</b> de Becchi a Turín. Quién era y a quién se encontró.<br>
-   <b style="color:var(--orange)">Semana 2 · Patio y escuela:</b> el cobertizo Pinardi, el juego y los oficios.<br>
-   <b style="color:var(--purple)">Semana 3 · Iglesia:</b> su forma de hacer y lo que le movía por dentro.<br>
-   Se cierra con la <b>fiesta</b>: el jueves 28 por la tarde para los grupos de tarde y el viernes 29 para los de mañana, porque el 31 cae en domingo.</p>
   </div>
   <div class="bridge">
    <h3>El hilo con nuestro año</h3>
@@ -144,256 +65,34 @@ map.forEach((l,id)=>{const el=document.getElementById(id);if(el)io.observe(el)})
   </div>
  </div>
  <div class="fmt">
-  <div><span class="m">Cada día · 5 min</span><b class="t">Un minuto con Don Bosco</b>Al empezar el día con el grupo, el educador o la educadora cuenta una historia breve y lanza una pregunta. Sin hojas ni pizarra: solo contar y escuchar.</div>
-  <div><span class="m">Una vez por semana · 45 min</span><b class="t">Gente de Valdocco</b>Cada semana, una persona cercana a Don Bosco entra en el grupo: Mamá Margarita (casa), Miguel Magone y los aprendices (patio y escuela) y Domingo Savio (iglesia). Su voz llega en una carta o en un chat que el grupo lee y contesta, sin disfraces. Después se ve su escena de la película y lo llevamos a nuestra casa.</div>
+  <div><span class="big">5<small>min</small></span><span class="m">Cada día</span><b class="t">Un minuto con Don Bosco</b><span>Al empezar el día con el grupo, el educador o la educadora cuenta una historia breve y lanza una pregunta. Sin hojas ni pizarra: solo contar y escuchar.</span></div>
+  <div><span class="big">45<small>min</small></span><span class="m">Una vez por semana</span><b class="t">Gente de Valdocco</b><span>Cada semana, una persona cercana a Don Bosco entra en el grupo: Mamá Margarita (casa), Miguel Magone y los aprendices (patio y escuela) y Domingo Savio (iglesia). Su voz llega en una carta o en un chat que el grupo lee y contesta. Después se ve su escena de la película y se lleva a nuestra vida en la casa.</span></div>
+          <div><span class="big">28<i>y</i>29</span><span class="m">Al final</span><b class="t">Fiesta de Don Bosco</b><span>Gymkhana, Cluedo o Boscaminata con juegos populares. El 31, domingo, es el día de Don Bosco.</span></div>
  </div>
 </div></section>
-
-<style>
-#calendario{background:var(--sf);border-block:1px solid var(--ln)}
-.cal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,.8fr);gap:.8rem}
-@media(max-width:820px){.cal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:460px){.cal{grid-template-columns:minmax(0,1fr)}}
-.cal a{display:block;text-decoration:none;color:#fff;background:var(--c);border-radius:14px;padding:1rem 1.1rem;min-height:9rem}
-.cal .d{font-weight:800;opacity:.9}.cal .n{font-family:var(--fd);font-size:2rem;line-height:1;margin:.3rem 0}
-.cal .x{font-size:.95rem;opacity:.95}
-.cal a:hover{filter:brightness(1.08)}
-</style>
-<section id="calendario"><div class="w">
- <h2>Calendario</h2>
- <p class="mu">Quince días lectivos. La sesión larga puede ir el día de la semana que mejor le venga a cada grupo; las historias diarias siguen el orden de abajo.</p>
- <div class="cal" style="margin-top:1rem">
-  <a href="#s1" style="--c:var(--red)"><div class="d">11 – 15 enero</div><div class="n">Casa</div><div class="x">Llegar a una ciudad nueva. Becchi, Turín y Bartolomé Garelli.</div></a>
-  <a href="#s2" style="--c:var(--orange)"><div class="d">18 – 22 enero</div><div class="n">Patio y escuela</div><div class="x">Un sitio propio. El cobertizo Pinardi, el patio y los oficios.</div></a>
-  <a href="#s3" style="--c:var(--purple)"><div class="d">25 – 28 enero</div><div class="n">Iglesia</div><div class="x">Su forma de hacer: razón, religión y cariño.</div></a>
-  <a href="#fiesta" style="--c:var(--blue)"><div class="d">Jue 28 tarde · Vie 29 mañana</div><div class="n">Fiesta</div><div class="x">Gymkhana, Cluedo o Boscaminata con juegos populares. El 31, domingo, es el día de Don Bosco.</div></a>
- </div>
-</div></section>
-
-
-<style>
-#pelicula .btns{display:flex;flex-wrap:wrap;gap:.6rem}
-#pelicula .full{display:inline-block;background:var(--teal);color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:.7rem 1.3rem}
-#pelicula .url{background:var(--sf);border:1px dashed var(--teal);border-radius:10px;padding:.6rem .9rem;overflow-wrap:anywhere;font-size:.95rem}
-#pelicula .tlb{position:relative;height:34px;border-radius:8px;background:var(--ln);margin:1.2rem 0 .3rem;overflow:hidden}
-#pelicula .tlb .pt{position:absolute;top:0;bottom:0;left:51.0%;border-left:2px dashed var(--mu)}
-#pelicula .mk{position:absolute;top:4px;bottom:4px;border-radius:4px;min-width:6px}
-#pelicula .tlx{display:flex;justify-content:space-between;color:var(--mu);font-size:.85rem}
-.frs{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.8rem;margin-top:1.2rem}
-.fr{display:flex;flex-direction:column;gap:.15rem;text-decoration:none;color:var(--ink);background:var(--sf);border:1px solid var(--ln);border-left:6px solid var(--c);border-radius:12px;padding:.8rem 1rem;min-height:44px}
-.fr:hover,.fr:focus-visible{border-color:var(--c)}
-.fr .tc{font-weight:800;color:var(--c);font-variant-numeric:tabular-nums}
-.fr .ds{font-size:.93rem;color:var(--mu)}.fr .us{font-size:.85rem;font-weight:700;margin-top:auto;padding-top:.3rem}
-ol.ses{list-style:none;padding:0;margin:.8rem 0 0;display:grid;gap:.5rem}
-ol.ses{grid-template-columns:repeat(auto-fill,minmax(min(100%,24rem),1fr))}
-ol.ses li{display:flex;flex-direction:column;gap:.2rem;background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:.6rem .9rem}
-ol.ses a{text-decoration:none;color:var(--ink);display:flex;flex-wrap:wrap;gap:.2rem .6rem;align-items:baseline}
-ol.ses .tc{color:var(--teal);font-weight:800;font-variant-numeric:tabular-nums}
-@media(max-width:600px){ol.ses li{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="pelicula"><div class="w">
- <h2>La película: <i>Don Bosco</i> (2004)</h2>
- <p>Cada tarjeta abre la película aquí mismo, en una ventana, <b>directamente en el minuto exacto</b>, y para sola al final del fragmento. Si preferís el reproductor del navegador, en esa ventana tenéis «Abrir en otra pestaña».</p>
- <p class="btns"><a class="full" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4" target="_blank" rel="noopener">▶ Ver la película completa</a><a class="full" style="background:var(--blue)" href="pelicula.html">Reproductor con capítulos</a></p>
- <p class="swipe">Desliza para ver todos los fragmentos ▸</p>
- <div class="frs"><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=330,530" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">0:05:30 – 0:08:50</span><b>Los chicos rezan por él</b><span class="ds">Arranque de la película: Don Bosco grave y sus chicos velándole toda la noche.</span><span class="us">Semana 3 · Jue 28</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=530,1060" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:08:50 – 0:17:40</span><b>La infancia en Becchi</b><span class="ds">Juanito, Mamá Margarita, el hermano Antonio y la salida de casa.</span><span class="us">Semana 1 · Lun 11 y mié 13</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1580,1650" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:26:20 – 0:27:30</span><b>El saltimbanqui</b><span class="ds">En la fiesta del pueblo, Juan sube a la cucaña y hace equilibrios ante todos.</span><span class="us">Semana 1 · Mar 12</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1860,2370" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:31:00 – 0:39:30</span><b>Turín: chicos explotados y la cárcel</b><span class="ds">Talleres donde se abusa de los chavales, un chico que muere solo y la visita a la prisión.</span><span class="us">Semana 1 · Jue 14</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2670,2790" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:44:30 – 0:46:30</span><b>Los primeros chicos de la calle</b><span class="ds">Don Bosco se mete en medio de una pandilla en plena calle.</span><span class="us">Semana 1 · Sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2670,2790" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">0:44:30 – 0:46:30</span><b>Entre la pandilla</b><span class="ds">En la película no sale el sueño; esta escena muestra cómo se acerca a los «lobos».</span><span class="us">Semana 3 · Lun 25</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2870,3030" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:47:50 – 0:50:30</span><b>El chico del claustro</b><span class="ds">Un sacristán echa a un chaval y Don Bosco se queda con él. Es la escena que más recuerda a Garelli.</span><span class="us">Semana 1 · Vie 15 · sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=3390,3750" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">0:56:30 – 1:02:30</span><b>Sin sitio: los echan</b><span class="ds">Quejas, policía y el oratorio que acaba en el bosque.</span><span class="us">Semana 2 · Lun 18</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5460,5680" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">1:31:00 – 1:34:40</span><b>Una segunda oportunidad</b><span class="ds">En la cárcel, un chico que lo tiene todo perdido acaba abrazado a Don Bosco.</span><span class="us">Semana 3 · sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5740,5980" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">1:35:40 – 1:39:40</span><b>El cobertizo Pinardi</b><span class="ds">Don Bosco, hundido, encuentra por fin un sitio: el cobertizo y la fiesta de la mudanza.</span><span class="us">Semana 2 · Mar 19 · sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5960,6110" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">1:39:20 – 1:41:50</span><b>El patio de Valdocco</b><span class="ds">Arranca la segunda parte: juegos y alboroto en el patio recién estrenado.</span><span class="us">Semana 2 · Jue 21 y sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=6600,6640" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">1:50:00 – 1:50:40</span><b>Uno más en el patio</b><span class="ds">Don Bosco sentado entre los chicos, sin despacho de por medio.</span><span class="us">Semana 3 · Mié 27</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=6800,7140" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">1:53:20 – 1:59:00</span><b>Mamá Margarita se va a Turín</b><span class="ds">Vuelve a Becchi a pedírselo, y ella deja su casa para cuidar a los chicos.</span><span class="us">Semana 2 · Mié 20</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=7200,7420" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">2:00:00 – 2:03:40</span><b>Un aprendiz y un contrato</b><span class="ds">Se enfrenta a un patrón que explota a un chico y firma un acuerdo con un artesano.</span><span class="us">Semana 2 · Vie 22 · sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=9220,9300" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">2:33:40 – 2:35:00</span><b>Chicos en la capilla</b><span class="ds">Los chicos de Valdocco en la capilla con Don Bosco.</span><span class="us">Semana 3 · Mar 26</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=11080,11720" target="_blank" rel="noopener" style="--c:var(--blue)"><span class="tc">3:04:40 – 3:15:20</span><b>La muerte de Don Bosco y el final</b><span class="ds">Sus últimos días y el rótulo final sobre la obra salesiana hoy.</span><span class="us">Fiesta · Vie 29</span></a></div>
- <h3>Si el grupo la ve entera: seis sesiones</h3>
- <p class="mu">La película dura 3 h 15 min. Estos cortes caen en cambios de escena y salen sesiones de 30 a 38 minutos.</p>
- <ol class="ses"><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=0,1860" target="_blank" rel="noopener"><b>Sesión 1</b><span class="tc">0:00:00 – 0:31:00</span></a><span>Infancia y seminario. Empieza con Don Bosco enfermo y rodeado de chicos, y salta atrás a Becchi.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1860,3750" target="_blank" rel="noopener"><b>Sesión 2</b><span class="tc">0:31:00 – 1:02:30</span></a><span>Turín: chicos explotados, la cárcel, los primeros chicos y el oratorio que no tiene sitio.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=3750,5980" target="_blank" rel="noopener"><b>Sesión 3</b><span class="tc">1:02:30 – 1:39:40</span></a><span>Los años más duros, hasta el cobertizo Pinardi. Aquí termina la primera parte.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5980,8260" target="_blank" rel="noopener"><b>Sesión 4</b><span class="tc">1:39:40 – 2:17:40</span></a><span>Segunda parte: Valdocco crece, llega Mamá Margarita, los talleres.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=8260,9780" target="_blank" rel="noopener"><b>Sesión 5</b><span class="tc">2:17:40 – 2:43:00</span></a><span>La vida en Valdocco: los chicos mayores, los primeros salesianos, las dificultades.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=9780" target="_blank" rel="noopener"><b>Sesión 6</b><span class="tc">2:43:00 – 3:15:30</span></a><span>Roma, la vejez y la muerte de Don Bosco.</span></li></ol>
- <p class="mu" style="margin-top:1rem">Los minutos están localizados revisando la imagen de la película cada 20 o 30 segundos, sin audio, así que pueden variar medio minuto arriba o abajo. Los enlaces dependen de que haciadios.com mantenga el archivo: si deja de funcionar, conviene tener la película descargada en un USB en cada sala y saltar a mano con estos minutos.</p>
-</div></section>
-
-<style>
-.wk{border-top:0;background:color-mix(in srgb,var(--c) 5%,var(--bg));padding-top:2.2rem;padding-bottom:3rem;margin-top:1.2rem}
-.wk .hd{background:var(--c);color:#fff;border-radius:18px;padding:1rem 1.4rem;align-items:center;gap:.2rem 1.2rem;margin-bottom:1rem}
-.wk .hd h2{color:#fff;margin:0}.wk .hd .wn{font-weight:800;font-size:1rem;background:rgba(255,255,255,.22);border-radius:999px;padding:.25rem .8rem}
-.wk .hd .d{color:#fff;opacity:.9;margin-left:auto}
-.wk .part{font-size:1.25rem;margin:2rem 0 .6rem;padding-top:1rem;border-top:2px solid color-mix(in srgb,var(--c) 35%,transparent);color:var(--c)}
-.wk .part span{color:var(--mu);font-weight:600;font-size:1rem}
-
-.wk .hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1rem}
-.wk .hd .d{color:#fff;opacity:.9;font-weight:800;margin-left:auto}
-.wk .why{font-size:1.1rem;max-width:48rem}
-.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem;margin-top:1rem}
-@media(max-width:1000px){.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.days{grid-template-columns:minmax(0,1fr)}}
-.day{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:.9rem 1rem;display:flex;flex-direction:column}
-.day .dt{font-weight:800;color:var(--c);font-size:.92rem}
-.day b.tt{display:block;font-size:1.05rem;margin:.15rem 0 .3rem;line-height:1.25}
-.day p{font-size:.95rem;margin:0 0 .6rem}
-.day .pl{font-size:.88rem;font-weight:800;color:var(--c);text-decoration:none;margin:0 0 .5rem}
-.day{cursor:pointer;transition:transform .15s,box-shadow .15s}
-.day:hover,.day:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.12);outline:none;border-color:var(--c)}
-.day .th{width:calc(100% + 2rem);margin:-.9rem -1rem .6rem;aspect-ratio:4/3;object-fit:cover;border-radius:12px 12px 0 0;display:block;max-width:none}
-.day .op{margin-top:.5rem;font-weight:800;color:var(--c);font-size:.9rem}
-
-.zoomable{cursor:zoom-in}
-dialog.lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;background:rgba(6,9,16,.96);color:#fff}
-dialog.lb::backdrop{background:rgba(6,9,16,.9)}
-.lb .st{display:grid;grid-template-rows:minmax(0,1fr) auto;height:100%}
-.lb .im{display:grid;place-items:center;min-height:0;padding:3.6rem 1rem .6rem}
-.lb .im{overflow:hidden}.lb .im img{max-width:100%;max-height:calc(100dvh - 10.5rem);object-fit:contain;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
-.lb .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem 1rem;padding:.8rem 1rem calc(1rem + env(safe-area-inset-bottom,0px))}
-.lb .cap{flex:1 1 100%;text-align:center;opacity:.85;font-size:.95rem;max-width:60rem;margin-inline:auto}
-.lb .bar a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 1.1rem;border-radius:999px;font-weight:800;text-decoration:none;color:#1D2330;background:#fff}
-.lb .bar a.sec{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
-.lb .x{position:absolute;top:.8rem;right:.8rem;width:48px;height:48px;border-radius:50%;border:0;font:inherit;font-size:1.5rem;background:rgba(255,255,255,.92);color:#1D2330;cursor:pointer}
-.lb a:focus-visible,.lb .x:focus-visible{outline:3px solid #7fd6cf;outline-offset:2px}
-.dm .pic img{cursor:zoom-in}
-.dm .vs{position:absolute;left:.8rem;top:.8rem;z-index:2;display:flex;gap:.25rem;background:rgba(255,255,255,.94);border-radius:999px;padding:.25rem;box-shadow:0 2px 10px rgba(0,0,0,.25)}
-.dm .vs[hidden]{display:none}
-.dm .vs button{font:inherit;font-size:.85rem;font-weight:800;border:0;border-radius:999px;padding:.45rem .8rem;min-height:36px;background:transparent;color:#1D2330;cursor:pointer}
-.dm .vs button[aria-pressed="true"]{background:var(--c);color:#fff}
-.dm .vs button:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
-.dm .pic.bw{background:#fff}.dm .pic.bw img{object-fit:contain}
-.dm .dlc{display:inline-flex;align-items:center;gap:.4rem;font-weight:800;margin-top:.8rem;color:var(--c)}
-.dm .dlc[hidden]{display:none}
-.col{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;margin-top:1rem}
-.col a{display:block;border:1px solid var(--ln);border-radius:14px;padding:1rem 1.2rem;text-decoration:none;color:var(--ink);background:var(--sf)}
-.col a b{display:block;font-size:1.1rem}.col a span{color:var(--mu);font-size:.95rem}
-@media(max-width:820px){.dm .ir .vs button{font-size:.82rem;padding:.4rem .65rem}}
-.gt{display:inline-flex;flex-wrap:wrap;gap:.25rem;background:var(--soft);border-radius:999px;padding:.25rem;margin:.6rem 0 1rem}
-.gt button{font:inherit;font-weight:800;font-size:.95rem;border:0;border-radius:999px;padding:.5rem 1rem;min-height:40px;background:transparent;color:var(--soft-ink);cursor:pointer}
-.gt button[aria-pressed="true"]{background:var(--teal);color:#fff}
-.gt button:focus-visible,.gal button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,14rem),1fr));gap:1rem}
-.gal button{font:inherit;text-align:left;border:1px solid var(--ln);border-radius:14px;overflow:hidden;padding:0;background:var(--sf);color:var(--ink);cursor:zoom-in;display:flex;flex-direction:column}
-.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#fff}
-.gal .bw img{object-fit:contain}
-.gal span{padding:.55rem .8rem .7rem;font-size:.92rem;line-height:1.3}.gal span b{display:block;font-size:.8rem;color:var(--mu);font-weight:800}
-.lb .vs{display:inline-flex;gap:.2rem;background:rgba(255,255,255,.14);border-radius:999px;padding:.2rem}
-.lb .vs[hidden]{display:none}
-.lb .vs button{font:inherit;font-size:.85rem;font-weight:800;border:0;border-radius:999px;padding:.45rem .8rem;min-height:38px;background:transparent;color:#fff;cursor:pointer}
-.lb .vs button[aria-pressed="true"]{background:#fff;color:#1D2330}
-.lb .ar{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;font:inherit;font-size:1.6rem;background:rgba(255,255,255,.92);color:#1D2330;cursor:pointer;z-index:2}
-.lb .ar[hidden]{display:none}.lb #lbP{left:.8rem}.lb #lbN{right:.8rem}
-.lb .im.bw img{background:#fff}
-.lb .vs button:focus-visible,.lb .ar:focus-visible{outline:3px solid #7fd6cf;outline-offset:2px}
-dialog.vm{border:0;padding:0;border-radius:18px;width:min(1100px,96vw);max-height:94vh;background:#0b1220;color:#fff;box-shadow:0 24px 80px rgba(0,0,0,.6);overflow:hidden}
-dialog.vm::backdrop{background:rgba(6,9,16,.88)}
-.vm .vh{display:flex;align-items:center;gap:1rem;padding:.8rem 1rem .8rem 1.2rem}
-.vm .vh div{flex:1;min-width:0}.vm .vh b{display:block;font-size:1.15rem}.vm .vh span{opacity:.75;font-size:.92rem}
-.vm .x{flex:none;width:44px;height:44px;border-radius:50%;border:0;font:inherit;font-size:1.4rem;background:rgba(255,255,255,.92);color:#1D2330;cursor:pointer}
-.vm video{display:block;width:100%;max-height:calc(94vh - 9rem);background:#000;aspect-ratio:16/9}
-.vm .vf{padding:2.5rem 1.5rem;text-align:center;line-height:1.6}
-.vm .vf[hidden],.vm video[hidden]{display:none}
-.vm .vf a,.vm .vbar a{color:#7fd6cf;font-weight:800}
-.vm .vbar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:.8rem 1.2rem calc(.9rem + env(safe-area-inset-bottom,0px));font-size:.95rem}
-.vm .vbar button{font:inherit;font-weight:800;min-height:40px;padding:.4rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer}
-.vm .vbar label{display:inline-flex;align-items:center;gap:.4rem;cursor:pointer}
-.vm .vbar .sp{flex:1}
-.vm .x:focus-visible,.vm .vbar button:focus-visible{outline:3px solid #7fd6cf;outline-offset:2px}
-@media(max-width:700px){dialog.vm{width:100vw;max-width:100vw;border-radius:0;max-height:100dvh}}
-.dm .dv{flex:none;margin:0 0 1rem;border-radius:14px;overflow:hidden;background:#0b1220;color:#fff}
-.dm .dv[hidden]{display:none}
-.dm .dv video{display:block;width:100%;aspect-ratio:16/9;background:#000}
-.dm .dv video[hidden],.dm .dvf[hidden]{display:none}
-.dm .dvf{padding:1.2rem 1rem;font-size:.95rem;line-height:1.5}
-.dm .dvb{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;padding:.55rem .8rem;font-size:.92rem}
-.dm .dvb span{font-weight:800;color:#7fd6cf;flex:1;min-width:9rem}
-.dm .dvb label{display:inline-flex;align-items:center;gap:.35rem;cursor:pointer}
-.dm .dvb button{font:inherit;font-weight:800;min-height:38px;padding:.35rem .9rem;border-radius:999px;border:0;background:#fff;color:#1D2330;cursor:pointer}
-.dm .dvb button:focus-visible{outline:3px solid #7fd6cf;outline-offset:2px}
-.dm .ir{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .9rem;margin:1rem 0 0}
-.dm .ir .vs{position:static;box-shadow:none;background:var(--soft);right:auto;overflow:visible}
-.dm .ir .vs button{color:var(--soft-ink)}
-.dm .ir .vs button[aria-pressed="true"]{color:#fff}
-.dm .zb{font:inherit;font-weight:800;font-size:.9rem;min-height:40px;padding:.4rem .9rem;border-radius:999px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);cursor:pointer}
-.dm .zb:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.dm .ir .dlc{margin-top:0}
-.dm .pic .zh{position:absolute;left:.8rem;bottom:.8rem;background:rgba(0,0,0,.6);color:#fff;font-size:.85rem;font-weight:800;border-radius:999px;padding:.3rem .7rem;pointer-events:none}
-dialog.dm{border:0;border-radius:20px;padding:0;width:min(1180px,96vw);height:min(760px,92vh);max-height:none;background:var(--sf);color:var(--ink);box-shadow:0 24px 80px rgba(0,0,0,.5);overflow:hidden}
-dialog.dm::backdrop{background:rgba(8,12,20,.78)}
-dialog.dm[open]{animation:dmIn .22s ease-out}
-@keyframes dmIn{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
-.dm .in{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);height:100%}
-.dm .pic{position:relative;background:#0b1220;min-height:0}
-.dm img{width:100%;height:100%;object-fit:cover;display:block}
-.dm .tx{padding:1.6rem 1.8rem 1.4rem;display:flex;flex-direction:column;overflow-y:auto;min-height:0}
-.dm .k{font-weight:800;color:var(--c);padding-right:3.2rem}
-.dm h3{margin:.3rem 0 .8rem;font-size:clamp(2rem,3.2vw,2.8rem)}
-.dm p{font-size:1.15rem;line-height:1.65;margin:0}
-.dm .q{background:var(--soft);color:var(--soft-ink);border-radius:12px;padding:.8rem 1rem;font-weight:700;font-size:1.1rem;margin:1.1rem 0}
-.dm .go{align-self:flex-start;background:var(--c);color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:.8rem 1.3rem}
-.dm .u{font-size:.9rem;margin-top:.8rem}
-.dm .nv{margin-top:auto;padding-top:1.2rem;display:flex;justify-content:space-between;gap:.6rem}
-.dm .nv button{font:inherit;font-weight:800;min-height:44px;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);cursor:pointer}
-.dm .nv button:disabled{opacity:.35;cursor:default}
-.dm .x{position:absolute;top:.8rem;right:.8rem;z-index:2;font:inherit;font-size:1.5rem;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#1D2330;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25)}
-.dm .x:focus-visible,.dm .nv button:focus-visible,.dm .go:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-@media(max-width:820px){
- dialog.dm{width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;border-radius:0;margin:0}
- .dm .in{display:flex;flex-direction:column;height:100%}
- .dm .pic{flex:none;width:100%;height:36dvh;aspect-ratio:auto;max-height:none}
- .dm .pic img{width:100%;height:100%;object-fit:cover}
- .dm .tx{flex:1 1 auto;min-height:0;padding:1.1rem 1.1rem 0}
- .dm .nv{position:sticky;bottom:0;background:var(--sf);margin:auto -1.1rem 0;padding:.7rem 1.1rem calc(.7rem + env(safe-area-inset-bottom,0px));border-top:1px solid var(--ln)}
- .dm .nv button{flex:1}
- .dm h3{font-size:2rem}
- .dm p{font-size:1.05rem}
-}
-}
-
-.swipe{display:none;color:var(--mu);font-size:.9rem;font-weight:700;margin:.6rem 0 0}
-@media(max-width:600px){
- .swipe{display:block}
- .days,.frs{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:.7rem;margin-inline:calc(-1*max(16px,4vw));padding:0 max(16px,4vw) .6rem;scroll-padding-inline:max(16px,4vw);scrollbar-width:none}
- .days::-webkit-scrollbar,.frs::-webkit-scrollbar{display:none}
- .days .day{flex:0 0 82%;scroll-snap-align:start}
- .frs .fr{flex:0 0 78%;scroll-snap-align:start}
- h2{font-size:2rem}
- .hero .w{padding-block:1.6rem 2rem}
-}
-.day .q{margin-top:auto;background:var(--soft);color:var(--soft-ink);border-radius:8px;padding:.45rem .6rem;font-weight:700;font-size:.93rem}
-.ses{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.4rem;margin-top:1.6rem}
-@media(max-width:820px){.ses{grid-template-columns:minmax(0,1fr)}}
-.box{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:1.1rem 1.3rem}
-.box h3{margin-top:0}
-ol.st{list-style:none;padding:0;margin:.6rem 0 0}
-ol.st li{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:.8rem;padding:.65rem 0;border-top:1px solid var(--ln)}
-ol.st .tm{font-weight:800;color:var(--c)}
-.who{font-weight:800;color:var(--c);font-size:.9rem}
-.carta{font-family:Georgia,serif;font-size:1rem;line-height:1.65;background:var(--sf);color:var(--ink);border-radius:8px;padding:.8rem 1rem}
-.chat{display:flex;flex-direction:column;gap:.4rem;margin-top:.6rem;background:#e5ddd5;border-radius:10px;padding:.7rem}
-.cb{max-width:80%;border-radius:10px;padding:.4rem .7rem;font-size:.95rem;color:#1D2330;background:#fff}
-.cb b{display:block;font-size:.75rem;color:#8A2B55}
-.cb.d{align-self:flex-end;background:#dcf8c6}.cb.d b{color:#037a73}
-.cx{align-self:center;font-size:.8rem;color:#566074;background:#ffffffaa;border-radius:8px;padding:.15rem .6rem}
-.alt ul{padding-left:1.1rem;margin:.4rem 0}.alt li{margin:.3rem 0;font-size:.95rem}
-details.ficha{margin-top:1rem;background:var(--soft);color:var(--soft-ink);border-radius:10px;padding:.7rem .9rem}
-details.ficha summary{cursor:pointer;font-weight:800;min-height:28px}
-details.ficha p{font-size:.95rem}
-figure.ill{margin:0;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--soft)}figure.ill img{width:100%;height:100%;object-fit:cover;display:block}figure.ill:empty{display:none}
-.side{display:flex;flex-direction:column;gap:1rem}
-.side .box{border-left:6px solid var(--c)}
-.mat{color:var(--mu);font-size:.93rem}
-blockquote{margin:.6rem 0;padding:.2rem 0 .2rem 1rem;border-left:4px solid var(--c);font-size:1.05rem}
-</style>
-
 <section id="s1" class="wk" style="--c:var(--red)"><div class="w">
- <div class="hd"><span class="wn">Semana 1</span><h2>Casa</h2><span class="d">11 – 15 de enero</span></div>
- <p class="why">Queremos que descubran que Don Bosco fue un chico pobre, sin padre, que tuvo que irse de casa para poder estudiar, y que como cura en Turín se dedicó a los chicos que llegaban del campo sin nadie. Y que todo empezó con alguien que preguntó un nombre.</p>
- <h3 class="part">Cada día <span>· la historia del día, unos minutos al empezar</span></h3>
- <p class="swipe">Desliza para ver todos los días ▸</p>
+ <div class="hd"><span class="wn">Semana 1<span class="d">, del 11 al 15 de enero</span></span><h2>Casa</h2><p class="why">Queremos que descubran que Don Bosco fue un chico pobre, sin padre, que tuvo que irse de casa para poder estudiar, y que como cura en Turín se dedicó a los chicos que llegaban del campo sin nadie. Y que todo empezó con alguien que preguntó un nombre.</p></div>
+ <h3 class="part">Cada día <span>La historia del día, cinco minutos al empezar</span></h3>
+ <p class="swipe">Desliza para ver todos los días</p>
  <div class="days">
-  <div class="day" data-img="img/d11.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d11.jpg" alt="" loading="lazy"><span class="dt">Lunes 11</span><b class="tt">Un niño de Becchi</b><p>Juan Bosco nace en 1815 en una aldea del norte de Italia. Su padre muere cuando él tiene dos años. Su madre, Margarita, saca adelante sola la casa y a tres hijos.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=530,630" target="_blank" rel="noopener">▶ En la película: 0:08:50</a><span class="q">¿Quién ha tirado de ti cuando ha hecho falta?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/d12.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d12.jpg" alt="" loading="lazy"><span class="dt">Martes 12</span><b class="tt">El saltimbanqui</b><p>De niño aprende malabares, trucos y a andar por la cuerda floja viendo a los feriantes. Monta funciones para los chavales del pueblo; la entrada es quedarse un rato a hablar después.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1580,1650" target="_blank" rel="noopener">▶ En la película: 0:26:20</a><span class="q">¿Qué sabes hacer tú que junta a la gente?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/d13.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d13.jpg" alt="" loading="lazy"><span class="dt">Miércoles 13</span><b class="tt">Irse de casa a los doce</b><p>Su hermanastro Antonio no quiere que estudie: dice que en el campo los libros sobran. Juan se marcha a trabajar de mozo en una granja y estudia a ratos. Tardará años en poder ir a la escuela.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=630,1060" target="_blank" rel="noopener">▶ En la película: 0:10:30</a><span class="q">¿Qué has tenido que dejar o esperar para seguir aprendiendo?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/d14.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d14.jpg" alt="" loading="lazy"><span class="dt">Jueves 14</span><b class="tt">Turín, 1841</b><p>Ya es cura y llega a una ciudad que crece a base de fábricas y obras. Ve chicos de pueblo trabajando de albañiles o deshollinadores, solos. En la cárcel encuentra a chavales de doce a dieciocho años y decide hacer algo para que no lleguen ahí.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1860,2370" target="_blank" rel="noopener">▶ En la película: 0:31:00</a><span class="q">¿Qué es lo más difícil de llegar a un sitio donde no conoces a nadie?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/d15.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d15.jpg" alt="" loading="lazy"><span class="dt">Viernes 15</span><b class="tt">«¿Sabes silbar?»</b><p>8 de diciembre de 1841. Un sacristán echa a golpes de la iglesia a un chico. Don Bosco lo llama, le pregunta su nombre (Bartolomé Garelli), si sabe leer, si sabe cantar… Todo no. «¿Y silbar?» Bartolomé se ríe. Es el primer chico del oratorio.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2870,3030" target="_blank" rel="noopener">▶ En la película: 0:47:50</a><span class="q">¿Quién te preguntó tu nombre aquí la primera vez?</span><span class="op">Abrir ▸</span></div>
+  <div class="day" data-img="img/d11.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d11.jpg" alt="" loading="lazy"><span class="dt"><span>Lunes</span> <b>11</b></span><b class="tt">Un niño de Becchi</b><p>Juan Bosco nace en 1815 en una aldea del norte de Italia. Su padre muere cuando él tiene dos años. Su madre, Margarita, saca adelante sola la casa y a tres hijos.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=530,630" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 0:08:50</a><span class="q">¿Quién te ayuda cuando lo necesitas?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/d12.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d12.jpg" alt="" loading="lazy"><span class="dt"><span>Martes</span> <b>12</b></span><b class="tt">El saltimbanqui</b><p>De niño aprende malabares, trucos y a andar por la cuerda floja viendo a los feriantes. Monta funciones para los chavales del pueblo; la entrada es quedarse un rato a hablar después.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1580,1650" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 0:26:20</a><span class="q">¿Qué se te da bien hacer?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/d13.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d13.jpg" alt="" loading="lazy"><span class="dt"><span>Miércoles</span> <b>13</b></span><b class="tt">Irse de casa a los doce</b><p>Su hermanastro Antonio no quiere que estudie: dice que en el campo los libros sobran. Juan se marcha a trabajar de mozo en una granja y estudia a ratos. Tardará años en poder ir a la escuela.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=630,1060" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 0:10:30</a><span class="q">¿Qué te gustaría mucho aprender?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/d14.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d14.jpg" alt="" loading="lazy"><span class="dt"><span>Jueves</span> <b>14</b></span><b class="tt">Turín, 1841</b><p>Ya es cura y llega a una ciudad que crece a base de fábricas y obras. Ve chicos de pueblo trabajando de albañiles o deshollinadores, solos. En la cárcel encuentra a chavales de doce a dieciocho años y decide hacer algo para que no lleguen ahí.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1860,2370" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 0:31:00</a><span class="q">¿Cómo te sientes cuando llegas a un sitio y no conoces a nadie?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/d15.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d15.jpg" alt="" loading="lazy"><span class="dt"><span>Viernes</span> <b>15</b></span><b class="tt">«¿Sabes silbar?»</b><p>8 de diciembre de 1841. Un sacristán echa a golpes de la iglesia a un chico. Don Bosco lo llama, le pregunta su nombre (Bartolomé Garelli), si sabe leer, si sabe cantar… Todo no. «¿Y silbar?» Bartolomé se ríe. Es el primer chico del oratorio.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2870,3030" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 0:47:50</a><span class="q">¿Quién fue la primera persona que te habló cuando llegaste aquí?</span><span class="op">Abrir</span></div>
  </div>
- <h3 class="part">Sesión de grupo de la semana <span>· una sesión completa</span></h3>
+ <h3 class="part">Sesión de grupo de la semana <span>Una sesión completa, de unos 45 minutos</span></h3>
  <div class="ses">
-  <div class="box"><span class="who">Gente de Valdocco · Casa</span><h3>Una carta de Mamá Margarita</h3>
+  <div class="box"><span class="who">Gente de Valdocco, Casa</span><h3>Una carta de Mamá Margarita</h3>
    <ol class="st">
     <li><span class="tm">5′</span><div>Minuto con Don Bosco del día.</div></li>
     <li><span class="tm">8′</span><div>Película: <a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=530,1060" target="_blank" rel="noopener">La infancia en Becchi (0:08:50)</a>. Antes de verla: «Fijaos en la madre. ¿Qué hace cuando las cosas se ponen feas en casa?».</div></li>
-    <li><span class="tm">7′</span><div><b>Una carta de Margarita.</b> La persona que lleva el grupo, o un chico o una chica que se haya ofrecido, lee en voz alta la carta que ella «dicta» a su hijo (abajo). Sin disfraz ni teatro: basta con leerla despacio.</div></li>
+    <li><span class="tm">7′</span><div><b>Una carta de Margarita.</b> La persona que lleva el grupo, o un chico o una chica que se haya ofrecido, lee en voz alta la carta que ella «dicta» a su hijo (abajo). No hace falta preparar nada: basta con leerla despacio.</div></li>
     <li><span class="tm">15′</span><div><b>Le contestamos.</b> Por parejas, escriben una respuesta corta a Margarita: cómo es su casa, quién les espera, qué les ha hecho sentirse en casa aquí. Quien quiera, la lee. Cada pareja se queda con su carta.</div></li>
     <li><span class="tm">8′</span><div><b>¿Quién es Margarita aquí?</b> ¿Quién hace en nuestra casa lo que hacía ella? Pensad en conserjería, limpieza, secretaría, voluntariado… Entre todo el grupo se escribe una nota de gracias a una de esas personas, y al acabar la sesión dos voluntarios se la llevan.</div></li>
     <li><span class="tm">2′</span><div>Cierre: se lee la frase de Don Bosco «No basta amar a los jóvenes; es necesario que se den cuenta de que son amados». ¿En qué se nota aquí? Dos o tres respuestas rápidas.</div></li>
    </ol>
-   <details class="ficha" open><summary>La carta de Mamá Margarita (para leer en voz alta)</summary>
+   <details class="ficha"><summary>La carta de Mamá Margarita (para leer en voz alta)</summary>
     <p class="carta">Querido chico, querida chica:<br>Me llamo Margarita y no sé leer ni escribir, así que esta carta se la dicto a mi hijo Juan. Me quedé viuda con 29 años y tres hijos. Hubo inviernos en que no teníamos casi nada y, aun así, nunca le cerramos la puerta a quien llamaba.<br>Cuando Juan tuvo que irse de casa con doce años se me partió el corazón, pero era la única manera de que siguiera estudiando. Ya mayor, me pidió que me fuera con él a Turín a cuidar de unos chicos que no tenían a nadie. Dejé mi casa, mi huerto y mis gallinas. En Valdocco cociné, lavé, remendé y vendí mis joyas y mi ajuar para comprar pan. No os voy a engañar: a veces me hacíais enfadar.<br>Pero una casa no son las paredes. Es que alguien te espere con la sopa caliente y te pregunte qué tal el día. ¿Quién hace eso por ti? ¿Para quién lo haces tú?<br>Un abrazo,<br>Margarita</p>
    </details>
    <details class="ficha"><summary>Más datos de Mamá Margarita</summary>
@@ -404,33 +103,31 @@ blockquote{margin:.6rem 0;padding:.2rem 0 .2rem 1rem;border-left:4px solid var(-
   </div>
   <div class="side">
    <figure class="ill"><img src="img/casa.jpg" loading="lazy" alt="Mamá Margarita sirve sopa a los chicos en la cocina de Valdocco"></figure>
-   <div class="box alt"><b>Otras formas de traer al personaje, sin disfraces</b><ul>
+   <div class="box alt"><b>Otras formas de presentar al personaje</b><ul>
      <li><b>Carta:</b> la que proponemos aquí. Se lee y se contesta.</li>
      <li><b>Audio:</b> alguien del equipo graba la carta en el móvil y se escucha con la ilustración proyectada.</li>
-     <li><b>Silla caliente sin disfraz:</b> un chico o una chica, con la ficha en la mano, responde en primera persona a las preguntas del grupo.</li>
+     <li><b>Silla caliente:</b> un chico o una chica, con la ficha en la mano, responde en primera persona a las preguntas del grupo.</li>
      <li><b>Chat:</b> una conversación de WhatsApp inventada entre el personaje y Don Bosco, que el grupo continúa.</li>
     </ul></div>
    <div class="box"><b>Gesto de la semana para el equipo</b><p>Saludar por su nombre en la puerta a cada chico y chica, sobre todo a quienes llevan menos tiempo. Si hay algún nombre que aún no sabemos pronunciar bien, preguntarlo.</p></div>
-   <div class="box"><b>Ojo</b><p>No pedimos a nadie que cuente su viaje ni hablamos de familias rotas. La historia de Margarita ya hace de espejo; quien quiera hablar de lo suyo, que lo haga.</p></div>
+   <div class="box"><b>Con delicadeza</b><p>No pedimos a nadie que cuente su historia familiar ni cómo llegó hasta aquí. La carta de Margarita ya hace de espejo; quien quiera compartir algo suyo, que lo haga.</p></div>
   </div>
  </div>
 </div></section>
-
 <section id="s2" class="wk" style="--c:var(--orange)"><div class="w">
- <div class="hd"><span class="wn">Semana 2</span><h2>Patio y escuela</h2><span class="d">18 – 22 de enero</span></div>
- <p class="why">Es la semana del nombre de la casa. Contamos cómo, tras años echado de todas partes, Don Bosco encontró un cobertizo, montó un patio y empezó a preparar a los chicos para trabajar. Encaja de lleno con los grupos de empleo y formación.</p>
- <h3 class="part">Cada día <span>· la historia del día, unos minutos al empezar</span></h3>
- <p class="swipe">Desliza para ver todos los días ▸</p>
+ <div class="hd"><span class="wn">Semana 2<span class="d">, del 18 al 22 de enero</span></span><h2>Patio y escuela</h2><p class="why">Es la semana del nombre de la casa. Contamos cómo, tras años echado de todas partes, Don Bosco encontró un cobertizo, montó un patio y empezó a preparar a los chicos para trabajar. Encaja de lleno con los grupos de empleo y formación.</p></div>
+ <h3 class="part">Cada día <span>La historia del día, cinco minutos al empezar</span></h3>
+ <p class="swipe">Desliza para ver todos los días</p>
  <div class="days">
-  <div class="day" data-img="img/d18.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d18.jpg" alt="" loading="lazy"><span class="dt">Lunes 18</span><b class="tt">El oratorio que no tenía sitio</b><p>Durante cinco años el oratorio va de un sitio a otro: un patio de iglesia, un cementerio, un prado. Los vecinos se quejan del ruido y los echan una y otra vez. Algunos dicen que Don Bosco se ha vuelto loco.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=3390,3750" target="_blank" rel="noopener">▶ En la película: 0:56:30</a><span class="q">¿Alguna vez os han hecho sentir que molestabais?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/d19.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d19.jpg" alt="" loading="lazy"><span class="dt">Martes 19</span><b class="tt">El cobertizo Pinardi</b><p>Domingo de Pascua de 1846. Don Bosco alquila a Francesco Pinardi un cobertizo bajo y medio hundido, con un prado delante. Es poca cosa, pero es suyo. Ahí nace Valdocco. Y de ahí viene nuestro nombre.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5740,5980" target="_blank" rel="noopener">▶ En la película: 1:35:40</a><span class="q">¿Sabías por qué nuestra casa se llama Pinardi?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/casa.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/casa.jpg" alt="" loading="lazy"><span class="dt">Miércoles 20</span><b class="tt">Llega Mamá Margarita</b><p>Ese noviembre su madre, ya mayor, deja el pueblo y se va a vivir con él. Cocina, remienda, riñe y cuida. Con ella el cobertizo empieza a tener cara de familia. Los chicos la llaman «mamá».</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=6800,7140" target="_blank" rel="noopener">▶ En la película: 1:53:20</a><span class="q">¿Qué hace falta para que un sitio se sienta casa?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/d21.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d21.jpg" alt="" loading="lazy"><span class="dt">Jueves 21</span><b class="tt">Miguel Magone, el jefe del patio</b><p>1857, estación de Carmagnola. Don Bosco se mete en un juego de guardias y ladrones y el jefe de la pandilla, Miguel, le planta cara. Acaban hablando y le invita a Valdocco. Allí es el que más corre del patio, pero está triste. Cuando por fin lo cuenta, cambia y se pone a cuidar a los nuevos.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5960,6110" target="_blank" rel="noopener">▶ En la película: 1:39:20</a><span class="q">¿Qué hace falta para dar una segunda oportunidad?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/escuela.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/escuela.jpg" alt="" loading="lazy"><span class="dt">Viernes 22</span><b class="tt">Un oficio y un contrato</b><p>Abre talleres de zapatería, sastrería, encuadernación e imprenta. Y a principios de la década de 1850 firma contratos de aprendiz con los patronos, que se comprometen entre otras cosas a enseñar el oficio, a corregir solo de palabra y a respetar los días festivos.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=7200,7420" target="_blank" rel="noopener">▶ En la película: 2:00:00</a><span class="q">¿Qué debería tener cualquier primer trabajo?</span><span class="op">Abrir ▸</span></div>
+  <div class="day" data-img="img/d18.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d18.jpg" alt="" loading="lazy"><span class="dt"><span>Lunes</span> <b>18</b></span><b class="tt">El oratorio que no tenía sitio</b><p>Durante cinco años el oratorio va de un sitio a otro: un patio de iglesia, un cementerio, un prado. Los vecinos se quejan del ruido y los echan una y otra vez. Algunos dicen que Don Bosco se ha vuelto loco.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=3390,3750" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 0:56:30</a><span class="q">¿Alguna vez te han hecho sentir que molestabas?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/d19.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d19.jpg" alt="" loading="lazy"><span class="dt"><span>Martes</span> <b>19</b></span><b class="tt">El cobertizo Pinardi</b><p>Domingo de Pascua de 1846. Don Bosco alquila a Francesco Pinardi un cobertizo bajo y medio hundido, con un prado delante. Es poca cosa, pero es suyo. Ahí nace Valdocco. Y de ahí viene nuestro nombre.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5740,5980" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 1:35:40</a><span class="q">¿Sabes por qué nuestra casa se llama Pinardi?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/casa.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/casa.jpg" alt="" loading="lazy"><span class="dt"><span>Miércoles</span> <b>20</b></span><b class="tt">Llega Mamá Margarita</b><p>Ese noviembre su madre, ya mayor, deja el pueblo y se va a vivir con él. Cocina, remienda, riñe y cuida. Con ella el cobertizo empieza a tener cara de familia. Los chicos la llaman «mamá».</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=6800,7140" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 1:53:20</a><span class="q">¿Qué hace que te sientas como en casa?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/d21.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d21.jpg" alt="" loading="lazy"><span class="dt"><span>Jueves</span> <b>21</b></span><b class="tt">Miguel Magone, el jefe del patio</b><p>1857, estación de Carmagnola. Don Bosco se mete en un juego de guardias y ladrones y el jefe de la pandilla, Miguel, le planta cara. Acaban hablando y le invita a Valdocco. Allí es el que más corre del patio, pero está triste. Cuando por fin lo cuenta, cambia y se pone a cuidar a los nuevos.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5960,6110" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 1:39:20</a><span class="q">¿Alguna vez te han dado otra oportunidad?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/escuela.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/escuela.jpg" alt="" loading="lazy"><span class="dt"><span>Viernes</span> <b>22</b></span><b class="tt">Un oficio y un contrato</b><p>Abre talleres de zapatería, sastrería, encuadernación e imprenta. Y a principios de la década de 1850 firma contratos de aprendiz con los patronos, que se comprometen entre otras cosas a enseñar el oficio, a corregir solo de palabra y a respetar los días festivos.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=7200,7420" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 2:00:00</a><span class="q">¿Qué te gustaría aprender a hacer para trabajar de mayor?</span><span class="op">Abrir</span></div>
  </div>
- <h3 class="part">Sesión de grupo de la semana <span>· una sesión completa</span></h3>
+ <h3 class="part">Sesión de grupo de la semana <span>Una sesión completa, de unos 45 minutos</span></h3>
  <div class="ses">
-  <div class="box"><span class="who">Gente de Valdocco · Patio y escuela</span><h3>El chat de Miguel Magone y los aprendices</h3>
+  <div class="box"><span class="who">Gente de Valdocco, Patio y escuela</span><h3>El chat de Miguel Magone y los aprendices</h3>
    <ol class="st">
     <li><span class="tm">5′</span><div>Minuto con Don Bosco del día.</div></li>
     <li><span class="tm">5′</span><div>Película: <a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5960,6110" target="_blank" rel="noopener">El patio de Valdocco (1:39:20)</a>.</div></li>
@@ -438,7 +135,7 @@ blockquote{margin:.6rem 0;padding:.2rem 0 .2rem 1rem;border-left:4px solid var(-
     <li><span class="tm">15′</span><div><b>Lo que sé hacer.</b> Valdocco aprendía con lo que traía cada chico. Cada uno escribe dos cosas que sabe hacer (un idioma, cocinar, arreglar un móvil, peinar, un deporte…) y una que le gustaría aprender. Después, por parejas, cada uno le enseña al otro en tres minutos algo de lo que sabe hacer, y al terminar se cuenta en voz alta qué ha aprendido cada uno.</div></li>
     <li><span class="tm">5′</span><div><b>Contrato de 1852.</b> Se leen las tres cosas que Don Bosco hacía firmar a los patronos: enseñar el oficio, corregir solo de palabra y respetar los días festivos. Se comparan con lo que saben hoy de sus derechos. Con los grupos de empleo se puede ver antes <a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=7200,7420" target="_blank" rel="noopener">Un aprendiz y un contrato (2:00:00)</a>.</div></li>
    </ol>
-   <details class="ficha" open><summary>El chat de Valdocco (inventado, a partir de su historia)</summary><div class="chat"><div class="cb m"><b>Miguel</b>¿Y tú quién eres? Aquí mando yo.</div><div class="cb d"><b>Don Bosco</b>Ya lo veo. Y mandas bien. ¿Cómo te llamas?</div><div class="cb m"><b>Miguel</b>Miguel Magone. ¿Y qué?</div><div class="cb d"><b>Don Bosco</b>¿Cuántos años tienes? ¿Vas a la escuela?</div><div class="cb m"><b>Miguel</b>Trece. A la escuela no, ¿para qué?</div><div class="cb d"><b>Don Bosco</b>¿Te gustaría aprender un oficio y tener un patio enorme para jugar?</div><div class="cb m"><b>Miguel</b>Depende. ¿Hay que portarse bien?</div><div class="cb d"><b>Don Bosco</b>Hay que estar alegre. Lo demás va viniendo. Ven a Turín.</div><div class="cx">Unas semanas después…</div><div class="cb m"><b>Miguel</b>Don Bosco, aquí juego más que nadie. Pero estoy mal y no sé por qué.</div><div class="cb d"><b>Don Bosco</b>Pásate esta tarde y lo hablamos.</div><div class="cx">Seguid vosotros…</div></div></details>
+   <details class="ficha"><summary>El chat de Valdocco (inventado, a partir de su historia)</summary><div class="chat"><div class="cb m"><b>Miguel</b>¿Y tú quién eres? Aquí mando yo.</div><div class="cb d"><b>Don Bosco</b>Ya lo veo. Y mandas bien. ¿Cómo te llamas?</div><div class="cb m"><b>Miguel</b>Miguel Magone. ¿Y qué?</div><div class="cb d"><b>Don Bosco</b>¿Cuántos años tienes? ¿Vas a la escuela?</div><div class="cb m"><b>Miguel</b>Trece. A la escuela no, ¿para qué?</div><div class="cb d"><b>Don Bosco</b>¿Te gustaría aprender un oficio y tener un patio enorme para jugar?</div><div class="cb m"><b>Miguel</b>Depende. ¿Hay que portarse bien?</div><div class="cb d"><b>Don Bosco</b>Hay que estar alegre. Lo demás va viniendo. Ven a Turín.</div><div class="cx">Unas semanas después…</div><div class="cb m"><b>Miguel</b>Don Bosco, aquí juego más que nadie. Pero estoy mal y no sé por qué.</div><div class="cb d"><b>Don Bosco</b>Pásate esta tarde y lo hablamos.</div><div class="cx">Seguid vosotros…</div></div></details>
    <details class="ficha"><summary>Ficha de Miguel Magone</summary>
     <p>Michele Magone (1845–1859), de Carmagnola. Se ha quedado sin padre, se pasa el día en la calle y es el jefe de una pandilla que juega a guardias y ladrones en la estación.</p>
     <p>En 1857 Don Bosco se mete en medio del juego. Miguel le planta cara, pero acaban hablando, y le invita a Valdocco. Allí al principio es el que más corre y más grita del patio, pero por dentro está triste y no sabe por qué. Un día se lo cuenta a Don Bosco, se siente perdonado y cambia: se convierte en el que cuida a los nuevos.</p>
@@ -454,21 +151,19 @@ blockquote{margin:.6rem 0;padding:.2rem 0 .2rem 1rem;border-left:4px solid var(-
   </div>
  </div>
 </div></section>
-
 <section id="s3" class="wk" style="--c:var(--purple)"><div class="w">
- <div class="hd"><span class="wn">Semana 3</span><h2>Iglesia</h2><span class="d">25 – 28 de enero</span></div>
- <p class="why">Los grupos de tarde tienen la fiesta el jueves 28, así que su última historia («Basta que seáis jóvenes») se cuenta al empezar la fiesta. Ahora toca el porqué. Don Bosco educaba así porque creía que Dios quiere a cada chico tal como es y que nadie está perdido. Lo contamos como lo que es, una propuesta cristiana, y dejamos sitio a quien vive otra fe o ninguna.</p>
- <h3 class="part">Cada día <span>· la historia del día, unos minutos al empezar</span></h3>
- <p class="swipe">Desliza para ver todos los días ▸</p>
+ <div class="hd"><span class="wn">Semana 3<span class="d">, del 25 al 28 de enero</span></span><h2>Iglesia</h2><p class="why">Los grupos de tarde tienen la fiesta el jueves 28, así que su última historia («Basta que seáis jóvenes») se cuenta al empezar la fiesta. Ahora toca el porqué. Don Bosco educaba así porque creía que Dios quiere a cada chico tal como es y que nadie está perdido. Lo contamos como lo que es, una propuesta cristiana, y dejamos sitio a quien vive otra fe o ninguna.</p></div>
+ <h3 class="part">Cada día <span>La historia del día, cinco minutos al empezar</span></h3>
+ <p class="swipe">Desliza para ver todos los días</p>
  <div class="days" style="grid-template-columns:repeat(4,minmax(0,1fr))">
-  <div class="day" data-img="img/d25.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d25.jpg" alt="" loading="lazy"><span class="dt">Lunes 25</span><b class="tt">El sueño de los nueve años</b><p>Juan sueña con un grupo de chicos que se pelean. Él se lía a golpes y alguien le para: «No con golpes, sino con mansedumbre». Los chicos se convierten en fieras y luego en corderos. Toda la vida dirá que ahí empezó todo.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2670,2790" target="_blank" rel="noopener">▶ En la película: 0:44:30</a><span class="q">¿Alguien te ha cambiado sin gritarte?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/d26.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d26.jpg" alt="" loading="lazy"><span class="dt">Martes 26</span><b class="tt">Domingo Savio: «Yo soy la tela»</b><p>1854. Un chico de 12 años llega a Valdocco y le dice a Don Bosco: «Yo soy la tela; usted sea el sastre». Allí descubre que ser santo es estar alegre y hacer bien lo de cada día. Se pone en medio de dos que se iban a pegar a pedradas, y no tira ninguno.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=9220,9300" target="_blank" rel="noopener">▶ En la película: 2:33:40</a><span class="q">¿Qué te gustaría que hicieran contigo, si tú fueras la tela?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/d27.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d27.jpg" alt="" loading="lazy"><span class="dt">Miércoles 27</span><b class="tt">Razón, religión y cariño</b><p>Así resumía su manera de educar: explicar en vez de imponer (razón), ayudar a encontrar sentido y a Dios (religión), y querer de forma que se note (cariño). Prevenir antes que castigar.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=6600,6640" target="_blank" rel="noopener">▶ En la película: 1:50:00</a><span class="q">¿Cuál de las tres crees que es más difícil?</span><span class="op">Abrir ▸</span></div>
-  <div class="day" data-img="img/d28.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d28.jpg" alt="" loading="lazy"><span class="dt">Jueves 28 · grupos de mañana</span><b class="tt">«Basta que seáis jóvenes»</b><p>Don Bosco escribió a sus chicos: «Basta que seáis jóvenes para que os ame con toda mi alma». No había que ganarse nada. Es lo mismo que cuenta Jesús del padre que sale corriendo a abrazar al hijo que vuelve.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=330,530" target="_blank" rel="noopener">▶ En la película: 0:05:30</a><span class="q">¿Quién te espera a ti?</span><span class="op">Abrir ▸</span></div>
+  <div class="day" data-img="img/d25.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d25.jpg" alt="" loading="lazy"><span class="dt"><span>Lunes</span> <b>25</b></span><b class="tt">El sueño de los nueve años</b><p>Juan sueña con un grupo de chicos que se pelean. Él se lía a golpes y alguien le para: «No con golpes, sino con mansedumbre». Los chicos se convierten en fieras y luego en corderos. Toda la vida dirá que ahí empezó todo.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2670,2790" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 0:44:30</a><span class="q">¿Alguien te ha ayudado a portarte mejor sin gritarte?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/d26.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d26.jpg" alt="" loading="lazy"><span class="dt"><span>Martes</span> <b>26</b></span><b class="tt">Domingo Savio: «Yo soy la tela»</b><p>1854. Un chico de 12 años llega a Valdocco y le dice a Don Bosco: «Yo soy la tela; usted sea el sastre». Allí descubre que ser santo es estar alegre y hacer bien lo de cada día. Se pone en medio de dos que se iban a pegar a pedradas, y no tira ninguno.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=9220,9300" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 2:33:40</a><span class="q">¿Quién te ayuda a ser mejor?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/d27.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d27.jpg" alt="" loading="lazy"><span class="dt"><span>Miércoles</span> <b>27</b></span><b class="tt">Razón, religión y cariño</b><p>Así resumía su manera de educar: explicar en vez de imponer (razón), ayudar a encontrar sentido y a Dios (religión), y querer de forma que se note (cariño). Prevenir antes que castigar.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=6600,6640" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 1:50:00</a><span class="q">¿Cómo se nota que alguien te quiere?</span><span class="op">Abrir</span></div>
+  <div class="day" data-img="img/d28.jpg" tabindex="0" role="button" aria-haspopup="dialog"><img class="th" onerror="this.remove()" src="img/d28.jpg" alt="" loading="lazy"><span class="dt"><span>Jueves</span> <b>28</b> <small>grupos de mañana</small></span><b class="tt">«Basta que seáis jóvenes»</b><p>Don Bosco escribió a sus chicos: «Basta que seáis jóvenes para que os ame con toda mi alma». No había que ganarse nada. Es lo mismo que cuenta Jesús del padre que sale corriendo a abrazar al hijo que vuelve.</p><a class="pl" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=330,530" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>En la película 0:05:30</a><span class="q">¿Quién te espera en casa?</span><span class="op">Abrir</span></div>
  </div>
- <h3 class="part">Sesión de grupo de la semana <span>· una sesión completa</span></h3>
+ <h3 class="part">Sesión de grupo de la semana <span>Una sesión completa, de unos 45 minutos</span></h3>
  <div class="ses">
-  <div class="box"><span class="who">Gente de Valdocco · Iglesia</span><h3>La tela y el sastre: Domingo Savio</h3>
+  <div class="box"><span class="who">Gente de Valdocco, Iglesia</span><h3>La tela y el sastre: Domingo Savio</h3>
    <ol class="st">
     <li><span class="tm">5′</span><div>Minuto con Don Bosco del día.</div></li>
     <li><span class="tm">5′</span><div>Quien lleva el grupo cuenta quién era Domingo Savio y lo que hizo el día en que dos compañeros habían quedado para pegarse a pedradas: se puso en medio y no tiró ninguno (está en la ficha). Pregunta rápida: ¿hace falta ser un santo para hacer eso?</div></li>
@@ -490,57 +185,71 @@ blockquote{margin:.6rem 0;padding:.2rem 0 .2rem 1rem;border-left:4px solid var(-
   </div>
  </div>
 </div></section>
-
-<style>
-#fiesta{background:var(--blue);color:#fff}
-#fiesta .mu{color:#fff;opacity:.85}
-.st4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:1.2rem}
-@media(max-width:860px){.st4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:480px){.st4{grid-template-columns:minmax(0,1fr)}}
-.st4 div{background:#fff;color:#1D2330;border-radius:14px;padding:1rem 1.1rem;border-top:6px solid var(--c)}
-.st4 b.n{font-family:var(--fd);font-weight:400;font-size:1.7rem;color:var(--c);display:block}
-.fdays{display:flex;flex-wrap:wrap;gap:.8rem;margin:.4rem 0 1rem}.fdays div{background:#fff;color:#1D2330;border-radius:12px;padding:.6rem 1rem;display:flex;flex-direction:column}.fdays b{font-family:var(--fd);font-weight:400;font-size:1.6rem;color:#2E6FB6;line-height:1.1}
-.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}@media(max-width:900px){.opts{grid-template-columns:minmax(0,1fr)}}
-.opt{background:#fff;color:#1D2330;border-radius:14px;padding:1rem 1.2rem}.opt h3{margin-top:.3rem;color:#2E6FB6}.opt ul{padding-left:1.1rem;margin:.4rem 0}.opt .tag{font-weight:800;font-size:.85rem;color:#566074}.opt .pm{font-size:.92rem;color:#566074;border-top:1px solid #DCE1E8;padding-top:.5rem}
-.fend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.4rem;margin-top:1.4rem}
-@media(max-width:760px){.fend{grid-template-columns:minmax(0,1fr)}}
-.fend .box{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff}
-</style>
+<!--salas--><section id="salas"><div class="w sl2">
+ <div><h2>Cada sala tiene un nombre</h2>
+  <p class="lead">Las salas de nuestros dos edificios llevan el nombre de personas y lugares de la vida de Don Bosco. Este mes las damos a conocer.</p>
+  <p class="sb"><a class="btn" href="salas.html">Entrar en las salas</a></p></div>
+ <a class="mq" href="salas.html" aria-label="Entrar en las salas"><img src="salas/maqueta.png" width="1400" height="956" alt="Maqueta de la primera planta del edificio antiguo con el nombre de cada sala" loading="lazy"></a>
+</div></section><!--/salas-->
 <section id="fiesta"><div class="w">
  <h2>Fiesta de Don Bosco</h2>
  <div class="fdays">
-  <div><b>Jueves 28 · tarde</b><span>Grupos de tarde</span></div>
-  <div><b>Viernes 29 · mañana</b><span>Grupos de mañana</span></div>
+  <div><b>Jueves 28, tarde</b><span>Grupos de tarde</span></div>
+  <div><b>Viernes 29, mañana</b><span>Grupos de mañana</span></div>
  </div>
- <p class="mu">Don Bosco murió el 31 de enero de 1888 y hoy los salesianos están en más de 130 países. Como el 31 cae en domingo, cada turno celebra su último día de la semana. La actividad central está por cerrar; estas son las tres opciones. En todas, los grupos se mezclan: <b>en cada equipo, alguien que lleve años con alguien que acabe de llegar</b>.</p>
+ <p class="mu">Don Bosco murió el 31 de enero de 1888 y hoy los salesianos están en más de 130 países. Como el 31 cae en domingo, cada turno celebra su último día de la semana. Para la actividad central hay tres opciones; cada equipo elige la que mejor encaje con sus grupos. En todas, los grupos se mezclan: <b>en cada equipo, alguien que lleve años con alguien que acabe de llegar</b>.</p>
  <div class="opts">
-  <div class="opt"><span class="tag">Opción A · 60 min</span><h3>Gymkhana Valdocco</h3><p>Cuatro estaciones de 12 minutos:</p>
+  <div class="opt"><span class="tag">Opción A, 60 min</span><h3>Gymkhana Valdocco</h3><p>Cuatro estaciones de 12 minutos:</p>
    <ul><li><b>Casa:</b> decir «bienvenido» y «¿cómo te llamas?» en todos los idiomas del equipo.</li><li><b>Patio:</b> retos de saltimbanqui, como malabares con pañuelos o equilibrio sobre una línea.</li><li><b>Escuela:</b> concurso con preguntas de las historias del mes.</li><li><b>Iglesia:</b> rincón tranquilo con una vela; cada equipo escribe una frase de gracias.</li></ul>
    <p class="pm"><b>A favor:</b> es fácil de montar y recoge el lema entero. <b>En contra:</b> se parece a otras fiestas.</p></div>
-  <div class="opt"><span class="tag">Opción B · 60–75 min</span><h3>Cluedo Valdocco</h3><p>Ha desaparecido la llave del cobertizo Pinardi y sin ella no hay fiesta. Los equipos recorren cinco espacios del centro (el patio, la cocina de Mamá Margarita, el taller, la capilla y la puerta) y en cada uno interrogan a un personaje, que interpreta un educador o una educadora: Mamá Margarita, el sacristán, Miguel Magone, el patrón del taller, un guardia… Las pistas salen de las historias del mes, así que gana quien mejor se las sabe. Al final, la llave aparece en el sitio más salesiano: en el bolsillo de alguien que la guardaba para abrir a los que llegan tarde.</p>
-   <p class="pm"><b>A favor:</b> es la opción más original y repasa todo el mes jugando. <b>En contra:</b> pide guion y de 5 a 6 adultos caracterizados.</p></div>
-  <div class="opt"><span class="tag">Opción C · 90 min</span><h3>Boscaminata y juegos populares</h3><p>Una caminata corta (30–40 min) a un parque cercano, como el oratorio itinerante que iba de prado en prado. Hay tres paradas con una historia contada en un minuto: Becchi, Turín y Pinardi. Al llegar, juegos de los de Valdocco: carrera de sacos, la soga, la gallinita ciega, zancos si los hay, y algún juego de los países de los chicos que enseñen ellos mismos.</p>
+  <div class="opt"><span class="tag">Opción B, 60–75 min</span><h3>Cluedo Valdocco</h3><p>Ha desaparecido la llave del cobertizo Pinardi y sin ella no hay fiesta. Los equipos recorren cinco espacios del centro (el patio, la cocina de Mamá Margarita, el taller, la capilla y la puerta) y en cada uno interrogan a un personaje, que interpreta un educador o una educadora: Mamá Margarita, el sacristán, Miguel Magone, el patrón del taller, un guardia… Las pistas salen de las historias del mes, así que gana quien mejor se las sabe. Al final, la llave aparece en el sitio más salesiano: en el bolsillo de alguien que la guardaba para abrir a los que llegan tarde.</p>
+   <p class="pm"><b>A favor:</b> es la opción más original y repasa todo el mes jugando. <b>En contra:</b> pide un guion y de 5 a 6 personas del equipo que hagan de personajes.</p></div>
+  <div class="opt"><span class="tag">Opción C, 90 min</span><h3>Boscaminata y juegos populares</h3><p>Una caminata corta (30–40 min) a un parque cercano, como el oratorio itinerante que iba de prado en prado. Hay tres paradas con una historia contada en un minuto: Becchi, Turín y Pinardi. Al llegar, juegos de los de Valdocco: carrera de sacos, la soga, la gallinita ciega, zancos si los hay, y algún juego de los países de los chicos que enseñen ellos mismos.</p>
    <p class="pm"><b>A favor:</b> es la más «patio» y sale del centro. <b>En contra:</b> depende del tiempo, de las autorizaciones y del horario de cada turno.</p></div>
  </div>
  <div class="fend">
-  <div class="box"><b>Cierre común · 15 minutos</b><p>Se puede abrir con el final de la película: <a style="color:#fff" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=11600,11700" target="_blank" rel="noopener">el rótulo final (3:13:20)</a>. Después se leen frases de gracias, suena <i>Sueños para todos</i> (musical «Sueños») y hay unas palabras breves de la dirección. Quien quiera, una oración a Don Bosco.</p></div>
+  <div class="box"><b>Cierre común, 15 minutos</b><p>Se puede abrir con el final de la película: <a style="color:#fff" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=11600,11700" target="_blank" rel="noopener">el rótulo final (3:13:20)</a>. Después se leen frases de gracias, suena <i>Sueños para todos</i> (musical «Sueños») y hay unas palabras breves de la dirección. Quien quiera, una oración a Don Bosco.</p></div>
   <div class="box"><b>Si da tiempo</b><p>Un chico o una chica enseña a todos algo que sabe hacer: un truco, un paso de baile, unas palabras en su idioma. Es la forma más salesiana de celebrar: que enseñe uno de ellos.</p></div>
  </div>
 </div></section>
-
-<style>
-.tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-@media(max-width:760px){.tips{grid-template-columns:minmax(0,1fr)}}
-.tips div{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:1rem 1.2rem}
-.tl{list-style:none;padding:0;margin:1rem 0 0;border-left:3px solid var(--teal)}
-.tl li{position:relative;padding:.35rem 0 .35rem 1.2rem}
-.tl li::before{content:"";position:absolute;left:-7px;top:.75rem;width:11px;height:11px;border-radius:50%;background:var(--teal)}
-.tl b{color:var(--teal);margin-right:.4rem}
-</style>
+<section id="pelicula"><div class="w">
+ <h2>La película: <i>Don Bosco</i> (2004)</h2>
+ <p>Cada enlace abre la película aquí mismo, en una ventana, <b>directamente en el minuto exacto</b>, y para sola al final del fragmento. Si preferís el reproductor del navegador, en esa ventana tenéis «Abrir en otra pestaña».</p>
+ <p class="btns"><a class="btn full" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>Ver la película completa</a><a class="btn full alt" href="pelicula.html">Reproductor con capítulos</a></p>
+ <h3>Si el grupo la ve entera: seis sesiones</h3>
+ <p class="mu">La película dura 3 h 15 min. Estos cortes caen en cambios de escena y salen sesiones de 30 a 38 minutos.</p>
+ <ol class="ses"><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=0,1860" target="_blank" rel="noopener"><b>Sesión 1</b><span class="tc">0:00:00 – 0:31:00</span></a><span>Infancia y seminario. Empieza con Don Bosco enfermo y rodeado de chicos, y salta atrás a Becchi.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1860,3750" target="_blank" rel="noopener"><b>Sesión 2</b><span class="tc">0:31:00 – 1:02:30</span></a><span>Turín: chicos explotados, la cárcel, los primeros chicos y el oratorio que no tiene sitio.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=3750,5980" target="_blank" rel="noopener"><b>Sesión 3</b><span class="tc">1:02:30 – 1:39:40</span></a><span>Los años más duros, hasta el cobertizo Pinardi. Aquí termina la primera parte.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5980,8260" target="_blank" rel="noopener"><b>Sesión 4</b><span class="tc">1:39:40 – 2:17:40</span></a><span>Segunda parte: Valdocco crece, llega Mamá Margarita, los talleres.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=8260,9780" target="_blank" rel="noopener"><b>Sesión 5</b><span class="tc">2:17:40 – 2:43:00</span></a><span>La vida en Valdocco: los chicos mayores, los primeros salesianos, las dificultades.</span></li><li><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=9780" target="_blank" rel="noopener"><b>Sesión 6</b><span class="tc">2:43:00 – 3:15:30</span></a><span>Roma, la vejez y la muerte de Don Bosco.</span></li></ol>
+ <details class="frag"><summary>Los 16 fragmentos que usamos en las historias y sesiones</summary>
+ <p class="swipe">Desliza para ver todos los fragmentos</p>
+ <div class="frs"><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=330,530" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">0:05:30 – 0:08:50</span><b>Los chicos rezan por él</b><span class="ds">Arranque de la película: Don Bosco grave y sus chicos velándole toda la noche.</span><span class="us">Semana 3, Jue 28</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=530,1060" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:08:50 – 0:17:40</span><b>La infancia en Becchi</b><span class="ds">Juanito, Mamá Margarita, el hermano Antonio y la salida de casa.</span><span class="us">Semana 1, Lun 11 y mié 13</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1580,1650" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:26:20 – 0:27:30</span><b>El saltimbanqui</b><span class="ds">En la fiesta del pueblo, Juan sube a la cucaña y hace equilibrios ante todos.</span><span class="us">Semana 1, Mar 12</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=1860,2370" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:31:00 – 0:39:30</span><b>Turín: chicos explotados y la cárcel</b><span class="ds">Talleres donde se abusa de los chavales, un chico que muere solo y la visita a la prisión.</span><span class="us">Semana 1, Jue 14</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2670,2790" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:44:30 – 0:46:30</span><b>Los primeros chicos de la calle</b><span class="ds">Don Bosco se mete en medio de una pandilla en plena calle.</span><span class="us">Semana 1, Sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2670,2790" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">0:44:30 – 0:46:30</span><b>Entre la pandilla</b><span class="ds">En la película no sale el sueño; esta escena muestra cómo se acerca a los «lobos».</span><span class="us">Semana 3, Lun 25</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=2870,3030" target="_blank" rel="noopener" style="--c:var(--red)"><span class="tc">0:47:50 – 0:50:30</span><b>El chico del claustro</b><span class="ds">Un sacristán echa a un chaval y Don Bosco se queda con él. Es la escena que más recuerda a Garelli.</span><span class="us">Semana 1, Vie 15, sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=3390,3750" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">0:56:30 – 1:02:30</span><b>Sin sitio: los echan</b><span class="ds">Quejas, policía y el oratorio que acaba en el bosque.</span><span class="us">Semana 2, Lun 18</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5460,5680" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">1:31:00 – 1:34:40</span><b>Una segunda oportunidad</b><span class="ds">En la cárcel, un chico que lo tiene todo perdido acaba abrazado a Don Bosco.</span><span class="us">Semana 3, sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5740,5980" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">1:35:40 – 1:39:40</span><b>El cobertizo Pinardi</b><span class="ds">Don Bosco, hundido, encuentra por fin un sitio: el cobertizo y la fiesta de la mudanza.</span><span class="us">Semana 2, Mar 19, sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=5960,6110" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">1:39:20 – 1:41:50</span><b>El patio de Valdocco</b><span class="ds">Arranca la segunda parte: juegos y alboroto en el patio recién estrenado.</span><span class="us">Semana 2, Jue 21 y sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=6600,6640" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">1:50:00 – 1:50:40</span><b>Uno más en el patio</b><span class="ds">Don Bosco sentado entre los chicos, sin despacho de por medio.</span><span class="us">Semana 3, Mié 27</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=6800,7140" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">1:53:20 – 1:59:00</span><b>Mamá Margarita se va a Turín</b><span class="ds">Vuelve a Becchi a pedírselo, y ella deja su casa para cuidar a los chicos.</span><span class="us">Semana 2, Mié 20</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=7200,7420" target="_blank" rel="noopener" style="--c:var(--orange)"><span class="tc">2:00:00 – 2:03:40</span><b>Un aprendiz y un contrato</b><span class="ds">Se enfrenta a un patrón que explota a un chico y firma un acuerdo con un artesano.</span><span class="us">Semana 2, Vie 22, sesión</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=9220,9300" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="tc">2:33:40 – 2:35:00</span><b>Chicos en la capilla</b><span class="ds">Los chicos de Valdocco en la capilla con Don Bosco.</span><span class="us">Semana 3, Mar 26</span></a><a class="fr" href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4#t=11080,11720" target="_blank" rel="noopener" style="--c:var(--blue)"><span class="tc">3:04:40 – 3:15:20</span><b>La muerte de Don Bosco y el final</b><span class="ds">Sus últimos días y el rótulo final sobre la obra salesiana hoy.</span><span class="us">Fiesta, Vie 29</span></a></div>
+ </details>
+ <p class="mu" style="margin-top:1rem">Los minutos son aproximados y pueden variar unos segundos. La película se ve desde haciadios.com: por si el enlace fallara algún día, conviene tener una copia en un USB y saltar a mano a estos minutos.</p>
+</div></section>
+<section id="recursos"><div class="w">
+ <h2>Recursos</h2>
+ <p class="mu">Material para preparar o ampliar las sesiones. Salvo la película, todo sale del dosier de enero de la inspectoría.</p>
+ <div class="res">
+  <a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4"><b>Película Don Bosco (2004) completa</b><span>3 h 15 min, fragmentos en «La película»</span></a>
+  <a href="https://www.youtube.com/watch?v=Qj542epZink"><b>Historia de Don Bosco para niños</b><span>Vídeo, grupos de pequeños</span></a>
+  <a href="https://www.youtube.com/watch?v=SFnMTHhKdkw"><b>Rita Pierson: Todo niño necesita un campeón</b><span>Charla TED, semana 3, mayores</span></a>
+  <a href="https://open.spotify.com/intl-es/track/1A6yuhkCLIFHfAZmw66yR4"><b>Sueños para todos</b><span>Musical «Sueños», Toño Casado, fiesta</span></a>
+  <a href="https://www.youtube.com/watch?v=NpzVTMTy2rQ"><b>Documental Canillitas (RTVE)</b><span>Testimonio, adolescentes</span></a>
+ </div>
+  <h3 id="ilustraciones">Ilustraciones</h3>
+ <p class="mu">Todas las ilustraciones del mes. Elige la versión y pincha en una para verla en grande y pasar de una a otra. Las de colorear son fáciles (4 a 8 años, trazo grueso) o con detalle (8 a 12 años).</p>
+ <div class="gt" id="galT" role="group" aria-label="Versión de las ilustraciones"><button data-v="c" aria-pressed="true">En color</button><button data-v="facil" aria-pressed="false">Para colorear: fácil</button><button data-v="detalle" aria-pressed="false">Para colorear: con detalle</button></div>
+ <p class="mu gn" id="galN" hidden></p>
+ <div class="gal" id="gal"></div>
+ <div class="col">
+  <a href="ilustraciones-color.pdf" download><b>Todas en color</b><span>Todas, una por página, A4</span></a>
+  <a href="colorear-facil.pdf" download><b>Para colorear, nivel fácil</b><span>Todas, una por página, para imprimir</span></a>
+  <a href="colorear-detalle.pdf" download><b>Para colorear, con detalle</b><span>Todas, una por página, para imprimir</span></a>
+ </div>
+</div></section>
 <section id="equipo"><div class="w">
  <h2>Para el equipo</h2>
  <div class="tips">
-  <div><b>Contar, no dar clase</b><p>Los minutos con Don Bosco funcionan contados con nuestras palabras, como quien cuenta algo que le pasó a un conocido. Mejor sin leer. Si la pregunta no da juego, se deja y no pasa nada.</p></div>
+  <div><b>Contar, no dar clase</b><p>Los minutos con Don Bosco funcionan mejor contados con nuestras palabras, como quien cuenta algo que le pasó a un conocido. Mejor sin leer. Si la pregunta no da juego, se deja y no pasa nada.</p></div>
   <div><b>Sin paternalismo</b><p>No presentamos a nuestros chicos como «los Garelli de hoy» ni como gente a la que hay que salvar. Don Bosco no hacía eso: se ponía a su altura y les daba responsabilidades.</p></div>
   <div><b>Cristiano y para todos</b><p>La propuesta es explícitamente cristiana. En los momentos de oración se invita, no se obliga, y quien es de otra fe participa desde la suya. Las historias y los casos sirven para cualquiera.</p></div>
   <div><b>Adaptar por edad</b><p>Para los más pequeños, el vídeo <i>Historia de Don Bosco para niños</i> y menos preguntas. Para los adultos, la semana 2 (contrato y oficios) y los casos de la semana 3 dan para mucho.</p></div>
@@ -557,38 +266,37 @@ blockquote{margin:.6rem 0;padding:.2rem 0 .2rem 1rem;border-left:4px solid var(-
  </ul>
 </div></section>
 
-<style>
-#recursos{background:var(--sf);border-top:1px solid var(--ln)}
-.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:1rem}
-@media(max-width:860px){.res{grid-template-columns:minmax(0,1fr)}}
-.res a{display:block;border:1px solid var(--ln);border-radius:12px;padding:.8rem 1rem;text-decoration:none;color:var(--ink);background:var(--bg)}
-.res a:hover{border-color:var(--teal)}
-.res b{display:block;color:var(--teal)}
-.res span{font-size:.93rem;color:var(--mu)}
-footer{padding:1.6rem 0 2.4rem;color:var(--mu);font-size:.9rem}
-</style>
-<section id="recursos"><div class="w">
- <h2>Recursos</h2>
- <p class="mu">Salvo la película, todos salen del dosier de enero de la inspectoría.</p>
- <div class="res">
-  <a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4"><b>Película Don Bosco (2004) completa</b><span>3 h 15 min · fragmentos en «La película»</span></a>
-  <a href="https://www.youtube.com/watch?v=Qj542epZink"><b>Historia de Don Bosco para niños</b><span>Vídeo · grupos de pequeños</span></a>
-  <a href="https://www.youtube.com/watch?v=SFnMTHhKdkw"><b>Rita Pierson: Todo niño necesita un campeón</b><span>Charla TED · semana 3, mayores</span></a>
-  <a href="https://open.spotify.com/intl-es/track/1A6yuhkCLIFHfAZmw66yR4"><b>Sueños para todos</b><span>Musical «Sueños», Toño Casado · fiesta</span></a>
-  <a href="https://www.youtube.com/watch?v=NpzVTMTy2rQ"><b>Documental Canillitas (RTVE)</b><span>Testimonio · adolescentes</span></a>
- </div>
-  <h3 id="ilustraciones">Ilustraciones</h3>
- <p class="mu">Todas las ilustraciones del mes. Elige la versión y pincha en una para verla en grande y pasar de una a otra. Las de colorear son fáciles (4 a 8 años, trazo grueso) o con detalle (8 a 12 años).</p>
- <div class="gt" id="galT" role="group" aria-label="Versión de las ilustraciones"><button data-v="c" aria-pressed="true">En color</button><button data-v="facil" aria-pressed="false">Colorear · fácil</button><button data-v="detalle" aria-pressed="false">Colorear · con detalle</button></div>
- <p class="mu gn" id="galN" hidden></p>
- <div class="gal" id="gal"></div>
- <div class="col">
-  <a href="ilustraciones-color.pdf" download><b>⬇ Todas en color</b><span>PDF · una por página, A4</span></a>
-  <a href="colorear-facil.pdf" download><b>⬇ Todas para colorear · fácil</b><span>PDF · una por página, listo para imprimir en A4</span></a>
-  <a href="colorear-detalle.pdf" download><b>⬇ Todas para colorear · con detalle</b><span>PDF · una por página, listo para imprimir en A4</span></a>
- </div>
-</div></section>
-<footer><div class="w">Mes de Don Bosco · 11–31 de enero de 2027 · Campaña de pastoral «Esta es tu casa»</div></footer>
+
+
+<script>
+{
+const N=document.getElementById('nav'),B=document.getElementById('mnB'),D=document.getElementById('dd'),DB=document.getElementById('ddB');
+const setDD=o=>{D.classList.toggle('open',o);DB.setAttribute('aria-expanded',o)};
+const setM=o=>{N.classList.toggle('open',o);B.setAttribute('aria-expanded',o);B.textContent=o?'Cerrar':'Menú'};
+DB.addEventListener('click',e=>{e.stopPropagation();setDD(!D.classList.contains('open'))});
+B.addEventListener('click',e=>{e.stopPropagation();setM(!N.classList.contains('open'))});
+N.querySelectorAll('.ls a').forEach(a=>a.addEventListener('click',()=>{setDD(false);setM(false)}));
+document.addEventListener('click',e=>{if(!D.contains(e.target))setDD(false);if(!N.contains(e.target))setM(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){setDD(false);setM(false)}});
+// resalta la sección en la que estás
+const links=[...N.querySelectorAll('.ls a')],map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+const clear=()=>{links.forEach(l=>l.classList.remove('on'));DB.classList.remove('on')};const hero=document.querySelector('.hero');addEventListener('scroll',()=>{if(scrollY<hero.offsetTop+hero.offsetHeight*.7)clear()},{passive:true});
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(scrollY<hero.offsetTop+hero.offsetHeight*.7){clear();return;}if(en.isIntersecting){links.forEach(l=>l.classList.remove('on'));const l=map.get(en.target.id);if(l){l.classList.add('on');DB.classList.toggle('on',!!l.closest('.ddm'))}}})},{rootMargin:'-45% 0px -50% 0px'});
+map.forEach((l,id)=>{const el=document.getElementById(id);if(el)io.observe(el)});
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<footer><div class="w"><img src="img/logo-esta-es-tu-casa.png" width="491" height="370" alt="Esta es tu casa"><div><b>Mes de Don Bosco 2027</b><br>Del 11 al 31 de enero. Campaña de pastoral «Esta es tu casa».</div></div></footer>
 
 
 <script>window.COL=['d11','d13','d14','d18','d19','casa','d25','escuela:detalle']; /* ilustraciones que ya tienen versión para colorear */</script>
@@ -596,12 +304,18 @@ footer{padding:1.6rem 0 2.4rem;color:var(--mu);font-size:.9rem}
  <div class="pic"><img id="dmI" alt=""><button class="x" id="dmX" aria-label="Cerrar">×</button></div>
  <div class="tx">
   <div class="k" id="dmK"></div><h3 id="dmT"></h3><p id="dmP"></p>
-  <div class="ir"><div id="dmV" hidden></div><button type="button" class="zb" id="dmZ">⤢ Ampliar imagen</button><span id="dmD" hidden></span></div><div class="q" id="dmQ"></div>
-  <div class="dv" id="dmVid"><video id="dmVV" controls playsinline preload="metadata"></video><div class="dvf" id="dmVF" hidden>El vídeo no se puede reproducir aquí (en la vista previa de Claude están bloqueados los vídeos de otras webs; en la web publicada sí funciona).</div>
-   <div class="dvb"><span id="dmVR"></span><label><input type="checkbox" id="dmVS" checked> Parar al final</label><button type="button" id="dmVB">⤢ Ver en grande</button></div></div>
+  <div class="ir"><div id="dmV" hidden></div><!--salas--><a class="zb sala" id="dmSa" hidden></a><!--/salas--><button type="button" class="zb pj" id="dmPJ">Proyectar</button><button type="button" class="zb" id="dmZ">Ampliar imagen</button><span id="dmD" hidden></span></div><div class="q" id="dmQ"></div>
+  <div class="dv" id="dmVid"><video id="dmVV" controls playsinline preload="metadata"></video><div class="dvf" id="dmVF" hidden>El vídeo no se puede reproducir aquí. Ábrelo con «Ver la película completa».</div>
+   <div class="dvb"><span id="dmVR"></span><label><input type="checkbox" id="dmVS" checked> Parar al final</label><button type="button" id="dmVB">Ver en grande</button></div></div>
   <div class="u"><a href="https://haciadios.com/wp-content/uploads/videos/Don%20Bosco.mp4" target="_blank" rel="noopener">Ver la película completa</a></div>
-  <div class="nv"><button id="dmPrev">◂ Día anterior</button><button id="dmNext">Día siguiente ▸</button></div>
- </div></div></dialog>
+  <div class="nv"><button id="dmPrev">Día anterior</button><button id="dmNext">Día siguiente</button></div>
+ </div></div><div class="pj-o" id="pjO" hidden role="dialog" aria-modal="true" aria-label="Proyectar la historia del día">
+ <img id="pjI" alt="">
+ <div class="pj-t"><span id="pjK"></span><h2 id="pjT"></h2><p id="pjQ"></p><button type="button" class="pj-play" id="pjV" aria-label="Ver el fragmento de la película"><span class="tri" aria-hidden="true"></span></button></div>
+ <div class="pj-v" id="pjW" hidden><video id="pjVV" controls playsinline preload="metadata"></video><p class="pj-vf" id="pjVF" hidden>El vídeo no se puede reproducir aquí. Ábrelo desde «Ver la película completa».</p></div>
+ <div class="pj-b"><button type="button" id="pjP" aria-label="Día anterior">‹</button><button type="button" id="pjN" aria-label="Día siguiente">›</button><button type="button" id="pjBk" hidden>Volver a la historia</button><button type="button" id="pjX">Salir</button></div>
+</div>
+</dialog>
 <script>
 {
 const d=document.getElementById('dm'),$=i=>document.getElementById(i);
@@ -609,15 +323,15 @@ const cards=[...document.querySelectorAll('.day[data-img]')];let cur=-1,back=nul
 const COL=window.COL;
 const VV=$('dmVV');let VA=0,VB=0,VH='';
 const hms=t=>{t=Math.round(t);return Math.floor(t/3600)+':'+String(Math.floor(t%3600/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')};
-function setVid(href){VV.pause();$('dmVid').hidden=!href;if(!href){VV.removeAttribute('src');VV.load();return;}
+function setVid(href){VV.pause();$('dmVid').hidden=!href;if(!href){window.dmVid=null;VV.removeAttribute('src');VV.load();return;}
  const m=href.match(/#t=([\d.]+)(?:,([\d.]+))?/);VA=m?+m[1]:0;VB=m&&m[2]?+m[2]:0;VH=href;
  $('dmVR').textContent='En la película: '+hms(VA)+(VB?' – '+hms(VB):'');
- VV.hidden=false;$('dmVF').hidden=true;VV.src=href.split('#')[0]+'#t='+VA;}
+ VV.hidden=false;$('dmVF').hidden=true;VV.src=href.split('#')[0]+'#t='+VA;window.dmVid={href,a:VA,b:VB};}
 VV.addEventListener('timeupdate',()=>{if(VB&&$('dmVS').checked&&VV.currentTime>=VB)VV.pause();});
 VV.addEventListener('error',()=>{if(!VV.getAttribute('src'))return;VV.hidden=true;$('dmVF').hidden=false;});
 $('dmVB').addEventListener('click',()=>{VV.pause();const at=VV.currentTime>VA+1?VV.currentTime:VA;window.playVM&&window.playVM(VH,$('dmT').textContent,{at,stop:$('dmVS').checked});});
 const key=c=>c.dataset.img.replace(/^img\/|\.jpg$/g,'');
-function show(v){const c=cards[cur],k=key(c),has=COL.some(x=>x.split(':')[0]===k);v='c';$('dmZ').textContent=has?'⤢ Ver en grande · también para colorear':'⤢ Ver en grande';ver=v;
+function show(v){const c=cards[cur],k=key(c),has=COL.some(x=>x.split(':')[0]===k);v='c';$('dmZ').textContent=has?'Ampliar imagen o versión para colorear':'Ampliar imagen';ver=v;
  $('dmV').hidden=true;[...$('dmV').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
  const src=v==='c'?c.dataset.img:'img/colorear/'+k+'-'+v+'.png';
  $('dmI').hidden=false;$('dmI').src=src;d.querySelector('.pic').classList.toggle('bw',v!=='c');
@@ -625,12 +339,13 @@ function show(v){const c=cards[cur],k=key(c),has=COL.some(x=>x.split(':')[0]===k
 
 function open(c){
  cur=cards.indexOf(c);
- const sec=c.closest('section');d.style.setProperty('--c',getComputedStyle(sec).getPropertyValue('--c'));
+ const sec=c.closest('section');d.style.setProperty('--c',getComputedStyle(sec).getPropertyValue('--c'));d.style.setProperty('--on',getComputedStyle(sec).getPropertyValue('--on'));
  $('dmI').onerror=()=>{$('dmI').hidden=true};show(ver);$('dmI').alt=c.querySelector('.tt').textContent;
- $('dmK').textContent=c.querySelector('.dt').textContent+' · '+sec.querySelector('h2').textContent;
+ $('dmK').textContent=c.querySelector('.dt').textContent+', '+sec.querySelector('h2').textContent;
  $('dmT').textContent=c.querySelector('.tt').textContent;$('dmP').textContent=c.querySelector('p').textContent;
  $('dmQ').textContent=c.querySelector('.q').textContent;
  const l=c.querySelector('a.pl');setVid(l?l.href:null);
+/*salas*/{const m={d15:['garelli','Bartolomé Garelli'],d19:['valdocco','Valdocco'],casa:['margarita','Mamá Margarita'],d21:['magone','Miguel Magone'],escuela:['bordone','José Bordone'],d26:['savio','Domingo Savio']}[key(c)],a=$('dmSa');a.hidden=!m;if(m){a.href='salas.html#sala-'+m[0];a.textContent='Su sala: '+m[1];}}
  $('dmPrev').disabled=cur<=0;$('dmNext').disabled=cur>=cards.length-1;
  d.querySelector('.tx').scrollTop=0;
  if(!d.open){back=c;d.showModal();document.documentElement.style.overflow='hidden';}
@@ -663,8 +378,8 @@ paint();
 <dialog class="vm" id="vm" aria-labelledby="vmT">
  <div class="vh"><div><b id="vmT"></b><span id="vmR"></span></div><button class="x" id="vmX" aria-label="Cerrar">×</button></div>
  <video id="vmV" controls playsinline preload="metadata"></video>
- <div class="vf" id="vmF" hidden>Desde aquí no se puede reproducir el vídeo (en la vista previa de Claude los vídeos de otras webs están bloqueados; en la web publicada sí funciona).<br><a id="vmF2" target="_blank" rel="noopener">Abrir el vídeo en otra pestaña</a></div>
- <div class="vbar"><button id="vmA" type="button">↺ Volver al inicio del fragmento</button><label id="vmSL"><input type="checkbox" id="vmS" checked> Parar al final del fragmento</label><span class="sp"></span><a id="vmO" target="_blank" rel="noopener">Abrir en otra pestaña</a></div>
+ <div class="vf" id="vmF" hidden>Desde aquí no se puede reproducir el vídeo.<br><a id="vmF2" target="_blank" rel="noopener">Abrir el vídeo en otra pestaña</a></div>
+ <div class="vbar"><button id="vmA" type="button">Volver al inicio</button><label id="vmSL"><input type="checkbox" id="vmS" checked> Parar al final del fragmento</label><span class="sp"></span><a id="vmO" target="_blank" rel="noopener">Abrir en otra pestaña</a></div>
 </dialog>
 <script>
 {
@@ -675,7 +390,7 @@ let A=0,B=0;
 function play(href,title,o){o=o||{};
  const m=href.match(/#t=([\d.]+)(?:,([\d.]+))?/);A=m?+m[1]:0;B=m&&m[2]?+m[2]:0;
  $('vmT').textContent=title||'Película Don Bosco (2004)';
- $('vmR').textContent=B?'Fragmento '+hms(A)+' – '+hms(B):(A?'Desde '+hms(A):'Película completa · 3 h 15 min');
+ $('vmR').textContent=B?'Fragmento '+hms(A)+' – '+hms(B):(A?'Desde '+hms(A):'Película completa, 3 h 15 min');
  $('vmA').hidden=!A&&!B;$('vmSL').hidden=!B;$('vmO').href=href;$('vmF2').href=href;
  $('vmF').hidden=true;V.hidden=false;
  V.src=BASE+(A?'#t='+A:'');
@@ -707,14 +422,14 @@ document.addEventListener('click',e=>{
  <button class="x" id="lbX" aria-label="Cerrar">×</button>
  <button class="ar" id="lbP" aria-label="Anterior">‹</button><button class="ar" id="lbN" aria-label="Siguiente">›</button>
  <div class="im"><img id="lbI" alt=""></div>
- <div class="bar"><span class="cap" id="lbC"></span><div class="vs" id="lbV" role="group" aria-label="Versión"><button data-v="c">En color</button><button data-v="facil">Colorear · fácil</button><button data-v="detalle">Colorear · con detalle</button></div><a id="lbD" download>⬇ Descargar imagen</a><a class="sec" id="lbO" target="_blank" rel="noopener">Abrir en otra pestaña</a></div>
+ <div class="bar"><span class="cap" id="lbC"></span><div class="vs" id="lbV" role="group" aria-label="Versión"><button data-v="c">En color</button><button data-v="facil">Para colorear: fácil</button><button data-v="detalle">Para colorear: con detalle</button></div><a id="lbD" download>Descargar</a><a class="sec" id="lbO" target="_blank" rel="noopener">Abrir en otra pestaña</a></div>
 </div></dialog>
 <script>
 {
 const lb=document.getElementById('lb'),I=document.getElementById('lbI'),C=document.getElementById('lbC'),D=document.getElementById('lbD'),O=document.getElementById('lbO');
 const full=src=>src.replace(/img\/([^/]+)\.jpg$/,'img/full/$1.jpg');
 const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\w]+/g,'-').replace(/^-|-$/g,'').toLowerCase().slice(0,60);
-const COL=window.COL,hasV=(k,v)=>v==='c'||COL.includes(k)||COL.includes(k+':'+v),anyB=k=>COL.some(x=>x.split(':')[0]===k),V={c:'En color',facil:'Para colorear · fácil',detalle:'Para colorear · con detalle'};
+const COL=window.COL,hasV=(k,v)=>v==='c'||COL.includes(k)||COL.includes(k+':'+v),anyB=k=>COL.some(x=>x.split(':')[0]===k),V={c:'En color',facil:'Para colorear, fácil',detalle:'Para colorear, con detalle'};
 const ALL=[];const add=(k,t,sub)=>{if(!ALL.some(x=>x.k===k))ALL.push({k,t,sub})};
 const hero=document.querySelector('.heroimg');if(hero)add('hero',hero.alt,'Portada');
 document.querySelectorAll('.day[data-img]').forEach(c=>add(c.dataset.img.replace(/^img\/|\.jpg$/g,''),c.querySelector('.tt').textContent,c.querySelector('.dt').textContent));
@@ -723,7 +438,7 @@ window.ALLILL=ALL;
 let L={list:ALL,i:0,v:'c'};
 const srcOf=(k,v,big)=>v==='c'?(big?'img/full/':'img/')+k+'.jpg':'img/colorear/'+k+'-'+v+'.png';
 function render(){const it=L.list[L.i],has=anyB(it.k);if(!hasV(it.k,L.v))L.v=!has?'c':hasV(it.k,'detalle')?'detalle':'facil';const bwN=L.list.filter(x=>hasV(x.k,L.v)).length;const src=srcOf(it.k,L.v,true);
- I.src=src;I.alt=it.t;C.textContent=(it.sub?it.sub+' · ':'')+it.t+(L.v!=='c'?' · '+V[L.v]:'');
+ I.src=src;I.alt=it.t;C.textContent=(it.sub?it.sub+', ':'')+it.t+(L.v!=='c'?', '+V[L.v]:'');
  lb.querySelector('.im').classList.toggle('bw',L.v!=='c');
  const VS=document.getElementById('lbV');VS.hidden=!has;[...VS.children].forEach(b=>{b.hidden=!hasV(it.k,b.dataset.v);b.setAttribute('aria-pressed',b.dataset.v===L.v)});
  D.href=src;D.setAttribute('download','don-bosco-'+(slug(it.sub+' '+it.t)||it.k)+(L.v==='c'?'.jpg':'-colorear-'+L.v+'.png'));O.href=src;
@@ -758,6 +473,52 @@ lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('i
 document.querySelectorAll('.heroimg,figure.ill img').forEach(im=>{im.classList.add('zoomable');im.tabIndex=0;im.setAttribute('role','button');
  const go=()=>openLB(im,im.alt);im.addEventListener('click',go);im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});});
 const _zm=()=>{const im=document.getElementById('dmI');const m=(im.getAttribute('src')||'').match(/-(facil|detalle)\.png$/);openLB(im,document.getElementById('dmT').textContent,m?m[1]:'c');};document.getElementById('dmI').addEventListener('click',_zm);document.getElementById('dmZ').addEventListener('click',_zm);
+}
+</script>
+<script>
+{
+const strip=document.getElementById('strip'),cards=[...document.querySelectorAll('.day[data-img]')];
+const byN=n=>cards.find(c=>c.querySelector('.dt b').textContent===String(n));
+strip.querySelectorAll('button[data-dia]').forEach(b=>b.addEventListener('click',()=>{const c=byN(b.dataset.dia);c&&c.click();}));
+// qué toca hoy (hora de Madrid)
+const p=new Intl.DateTimeFormat('es-ES',{timeZone:'Europe/Madrid',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date());
+const g=t=>+p.find(x=>x.type===t).value,y=g('year'),mo=g('month'),d=g('day');
+const L=document.getElementById('hoyL'),T=document.getElementById('hoyT'),P=document.getElementById('hoyP'),B=document.getElementById('hoyB');
+const start=new Date(Date.UTC(2027,0,11)),now=new Date(Date.UTC(y,mo-1,d)),diff=Math.round((start-now)/864e5);
+const nums=cards.map(c=>+c.querySelector('.dt b').textContent);
+let target=null;
+if(y===2027&&mo===1&&d>=11){
+ strip.querySelectorAll('[data-dia],[data-f]').forEach(el=>{const n=+(el.dataset.dia||el.dataset.f);if(n<d)el.classList.add('past');if(n===d)el.classList.add('today');});
+ if(nums.includes(d)){target=d;L.textContent='Hoy, '+byN(d).querySelector('.dt span').textContent.toLowerCase()+' '+d+' de enero';T.textContent=byN(d).querySelector('.tt').textContent;P.textContent=byN(d).querySelector('.q').textContent;B.textContent='Abrir la historia de hoy';}
+ else if(d===29||d===28&&false){L.textContent='Hoy';T.textContent='Fiesta de Don Bosco';P.textContent='Los grupos de mañana celebran hoy la fiesta.';B.textContent='Ver la fiesta';B.onclick=()=>location.hash='#fiesta';}
+ else if(d===31){L.textContent='Hoy, 31 de enero';T.textContent='Día de Don Bosco';P.textContent='Murió en Turín el 31 de enero de 1888.';B.hidden=true;}
+ else if(d<29){target=nums.find(n=>n>d);if(target){L.textContent='El próximo día';T.textContent=byN(target).querySelector('.tt').textContent;P.textContent=byN(target).querySelector('.dt span').textContent+' '+target+' de enero';B.textContent='Abrir esa historia';}}
+ else{L.textContent='El mes de Don Bosco ha terminado';T.textContent='Gracias por contarlo';P.textContent='Las ilustraciones y los materiales siguen aquí.';B.textContent='Ver las ilustraciones';B.onclick=()=>location.hash='#ilustraciones';}
+}else if(diff>0){
+ target=11;L.textContent=diff===1?'Empieza mañana':'Faltan '+diff+' días';T.textContent='Del 11 al 31 de enero';P.textContent='El lunes 11 se abre con «'+byN(11).querySelector('.tt').textContent+'».';B.textContent='Ver el primer día';
+}else{L.textContent='Mes de Don Bosco 2027';B.textContent='Ver el primer día';target=11;}
+if(target)B.onclick=()=>{const c=byN(target);c&&c.click();};
+
+}
+</script>
+<script>
+{
+const O=document.getElementById('pjO'),dm=document.getElementById('dm'),$=i=>document.getElementById(i);
+const PV=$('pjVV'),hms=t=>{t=Math.round(t);return Math.floor(t/3600)+':'+String(Math.floor(t%3600/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')};let VA=0,VB=0;
+const hideVid=()=>{PV.pause();$('pjW').hidden=true;$('pjBk').hidden=true;O.classList.remove('vid');};
+const showVid=()=>{const v=window.dmVid;if(!v)return;try{const dv=document.getElementById('dmVV');dv&&dv.pause()}catch(e){}VA=v.a;VB=v.b;$('pjVF').hidden=true;PV.hidden=false;PV.src=v.href.split('#')[0]+'#t='+VA;PV.pause();$('pjW').hidden=false;$('pjBk').hidden=false;O.classList.add('vid');try{if(!document.fullscreenElement&&O.requestFullscreen)O.requestFullscreen().catch(()=>{})}catch(e){}PV.focus();};
+PV.addEventListener('loadedmetadata',()=>{if(Math.abs(PV.currentTime-VA)>1)PV.currentTime=VA;PV.pause();});
+PV.addEventListener('timeupdate',()=>{if(VB&&PV.currentTime>=VB){PV.pause();PV.currentTime=VB;}});
+PV.addEventListener('error',()=>{if(!PV.getAttribute('src'))return;PV.hidden=true;$('pjVF').hidden=false;});
+$('pjV').addEventListener('click',showVid);$('pjBk').addEventListener('click',hideVid);
+const fill=()=>{hideVid();const v=window.dmVid;$('pjV').hidden=!v;$('pjI').src=$('dmI').src;$('pjI').alt=$('dmI').alt;$('pjK').textContent=$('dmK').textContent;$('pjT').textContent=$('dmT').textContent;$('pjQ').textContent=$('dmQ').textContent;O.style.setProperty('--c',dm.style.getPropertyValue('--c'));O.style.setProperty('--on',dm.style.getPropertyValue('--on'));$('pjP').disabled=$('dmPrev').disabled;$('pjN').disabled=$('dmNext').disabled;};
+const open=()=>{fill();O.hidden=false;document.documentElement.classList.add('pj-on');try{O.requestFullscreen&&O.requestFullscreen().catch(()=>{})}catch(e){}$('pjX').focus();};
+const close=()=>{hideVid();PV.removeAttribute('src');O.hidden=true;document.documentElement.classList.remove('pj-on');try{document.fullscreenElement&&document.exitFullscreen()}catch(e){}$('dmPJ').focus();};
+$('dmPJ').addEventListener('click',open);$('pjX').addEventListener('click',close);
+$('pjP').addEventListener('click',()=>{$('dmPrev').click();fill();});$('pjN').addEventListener('click',()=>{$('dmNext').click();fill();});
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&!O.hidden)close();});
+O.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();if(O.classList.contains('vid'))hideVid();else close();return;}if(O.classList.contains('vid'))return;if(e.key==='ArrowLeft'){$('pjP').click();}if(e.key==='ArrowRight'){$('pjN').click();}});
+dm.addEventListener('close',()=>{if(!O.hidden)close();});
 }
 </script>
 </body>

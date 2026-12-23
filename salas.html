@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cada sala tiene un nombre. Mes de Don Bosco 2027</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="favicon-32.png?v=2" sizes="32x32" type="image/png"><link rel="stylesheet" href="salas/base.css"><link rel="stylesheet" href="salas/estilo.css"></head><body>
+<header class="top"><div class="w"><a class="brand" href="index.html"><img src="img/logo-esta-es-tu-casa.png" alt="Esta es tu casa"><span>Mes de Don Bosco</span></a>
+<nav><a href="#iniciativa">La iniciativa</a><a href="#planos">Planos</a><a href="#quien">Quién es quién</a></nav><a class="vuelve" href="index.html#salas">Volver al mes</a><button class="thm" id="thm" type="button" aria-label="Cambiar entre modo claro y oscuro">☾</button></div></header>
+<main>
+<section id="iniciativa"><div class="w">
+ <div class="ini"><div><h1>Cada sala tiene un nombre</h1>
+  <p class="ld">En una casa, las habitaciones no se llaman «Aula 2». Se llaman por lo que pasa en ellas o por quien vive allí. Si esta es nuestra casa, sus salas también merecen un nombre.</p></div>
+  <div><p>Hace tiempo acordamos que cada sala llevaría el nombre de una persona o un lugar de la vida de Don Bosco. En algunas cristaleras ya está puesto, pero poca gente sabe quién es quién.</p>
+  <p>En el mes de Don Bosco lo damos a conocer. Cada puerta tendrá un rótulo con su nombre y su cara, y cada grupo o equipo preparará algo, a su manera, sobre el personaje de su sala.</p>
+  <p class="irp"><a href="#planos">Ver los planos</a></p></div></div>
+</div></section>
+<section id="porque"><div class="w">
+ <h2>Por qué lo hacemos</h2>
+ <div class="raz"><div><h3>Para conocer a Don Bosco sin dar una clase</h3><p>Su historia está llena de gente: su madre, su primer maestro, sus amigos, los chicos que llegaron a su casa. Con sus nombres en las puertas, los vemos todos los días.</p></div>
+ <div><h3>Porque se parecen a quien entra por la puerta</h3><p>Hay un chico que trabajaba en la obra, otro que no sabía leer, una niña que cambió de país y una chica que montó un taller. Alguien se va a reconocer en alguno.</p></div></div>
+ <h2 class="h2b">Qué queremos conseguir</h2>
+ <ol class="mt"><li><h3>Que cada grupo sepa contar de quién es su sala</h3><p>Quién fue, qué hizo y por qué su nombre está en esa puerta y no en otra.</p></li>
+ <li><h3>Que la gente de Valdocco se quede todo el año</h3><p>En enero conocemos a varias de estas personas en las historias de cada día. En las puertas seguirán cuando acabe el mes.</p></li>
+ <li><h3>Que llamemos a las salas por su nombre</h3><p>Los dos edificios repiten Aula 1, 2, 3 y 4. «Quedamos en Buzzetti» suena a casa y solo puede ser un sitio.</p></li></ol>
+</div></section>
+<section id="planos"><div class="w">
+ <div class="cab"><h2>Busca tu sala</h2><p>Pulsa una sala en el plano, o búscala en el directorio, para saber quién es, por qué está ahí y cómo llegar.</p></div>
+ <div class="visor">
+  <div class="barra">
+   <div class="seg" id="edi" role="group" aria-label="Edificio"><button type="button" data-e="cp">Casa Pinardi</button><button type="button" data-e="rv">Edificio antiguo</button></div>
+   <div class="seg" id="pla" role="group" aria-label="Planta"></div>
+   <div class="seg" id="vis" role="group" aria-label="Vista"><button type="button" data-v="2">Plano</button><button type="button" data-v="3">3D</button></div>
+  </div>
+  <div class="cuerpo">
+   <div class="lienzo" id="lienzo"><div id="esc"></div>
+    <div class="leyenda" id="ley"><b id="leT"></b><div class="regla"><i></i><i></i><i></i><i></i><i></i></div><span id="leE"></span></div>
+    <div class="ctl"><button type="button" id="bC" class="tx" aria-pressed="true">Cotas</button><button type="button" id="bM" class="tx" aria-pressed="true">Muebles</button><button type="button" id="zm" aria-label="Alejar">−</button><button type="button" id="zM" aria-label="Acercar">+</button><button type="button" id="z0" class="tx">Centrar</button></div>
+   </div>
+   <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+ </div>
+ <p class="nota">Dibujados sobre los planos del centro. Las cotas son aproximadas y el mobiliario es de ejemplo: no sirven para obras ni para evacuación. <a href="salas/planos.pdf">Planos en PDF, a escala, para imprimir en A3</a></p>
+</div></section>
+
+<section id="quien"><div class="w"><h2>Quién es quién y por qué está ahí</h2><div id="fichas"></div>
+<details class="fu"><summary>De dónde sale la información</summary><p id="fu"></p></details></div></section>
+</main>
+<script src="salas/salas.js"></script><script src="salas/planos.js"></script><script src="salas/dibujo.js"></script><script src="salas/visor.js"></script>
+</body></html>
