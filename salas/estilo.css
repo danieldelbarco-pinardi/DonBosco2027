@@ -66,4 +66,6 @@ section{padding-block:clamp(3rem,6vw,5.5rem)}
 .fu{margin-top:2.5rem;font-size:.92rem;color:var(--mu)}.fu summary{cursor:pointer;font-weight:700;min-height:44px}
 @media(max-width:760px){.barra{padding:.5rem;gap:.4rem}.seg button{padding:.4rem .62rem;font-size:.83rem}#edi{width:100%}#edi button{flex:1}.leyenda,#bM,#pla [data-f='-1']{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+.tx p+p{margin-top:.7rem}.tx .dato{background:var(--soft);border-radius:12px;padding:.75rem .9rem;font-weight:600;font-size:.95rem;text-align:left;hyphens:none;margin-top:.9rem}.tx details{margin:.8rem 0 0}.tx summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:.2em}
+.ficha img.lu,.fi>img.lu{object-position:50% 82%}
 .vuelve{border:2px solid var(--ink);border-radius:99px;padding:.6rem 1.1rem;font-weight:700;font-size:.92rem;line-height:1;text-decoration:none;white-space:nowrap}.vuelve:hover{background:var(--ink);color:var(--paper)}@media(max-width:760px){.vuelve{margin-left:auto}.thm{margin-left:0}.brand span{display:none}}
